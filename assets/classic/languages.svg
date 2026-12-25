@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="166" viewBox="0 0 440 166" role="img" font-family="Verdana, Arial, sans-serif"><title>Public repository languages</title>
+<rect x="1" y="1" width="438" height="164" rx="9" fill="#0d0717" stroke="#40264e"/>
+<text x="20" y="30" font-size="17" fill="#ff507f" font-weight="700" text-anchor="start">Public repository languages</text>
+<text x="20" y="48" font-size="10" fill="#bcabc5" font-weight="400" text-anchor="start">Public code only · private stack not ranked</text>
+<rect x="20" y="63" width="400.0" height="9" rx="2" fill="#00f0ff"/>
+<rect x="20" y="82" width="9" height="9" rx="2" fill="#00f0ff"/>
+<text x="35" y="91" font-size="11" fill="#e8e0ee" font-weight="400" text-anchor="start">Python</text>
+<text x="206" y="91" font-size="11" fill="#bcabc5" font-weight="400" text-anchor="end">100.0%</text>
+</svg>

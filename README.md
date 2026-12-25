@@ -1,69 +1,127 @@
-<div align="center">
+<!-- Typing Banner -->
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?size=28&color=39FF14&width=850&lines=Forge+%26+Fang+Studios+%7C+Security+%7C+Development+%7C+Design;Engineering+Secure%2C+Scalable%2C+Futuristic+Systems." alt="Forge & Fang Studios intro">
+</p>
 
-# ⚔️ FORGE & FANG STUDIOS
+<h1 align="center">⚔️ Forge & Fang Studios ⚔️</h1>
+<p align="center">
+  Specialists in <b>Security</b>, <b>Development</b>, and <b>Design</b>.<br/>
+  We architect cyber-resilient systems with precision and style.
+</p>
 
-**SECURITY · DEVELOPMENT · DESIGN**
+<p align="center">
+  <a href="https://komarev.com/ghpvc/?username=ForgeAndFangStudio&style=for-the-badge&color=39FF14">
+    <img src="https://komarev.com/ghpvc/?username=ForgeAndFangStudio&style=for-the-badge&color=39FF14" alt="Profile views"/>
+  </a>
+  <a href="https://github.com/ForgeAndFangStudio">
+    <img alt="followers" src="https://img.shields.io/github/followers/ForgeAndFangStudio?style=for-the-badge&color=00F0FF">
+  </a>
+  <a href="https://forgeandfangstudio.com">
+    <img alt="site" src="https://img.shields.io/badge/Website-forgeandfangstudio.com-black?style=for-the-badge&logo=torbrowser&logoColor=39FF14">
+  </a>
+</p>
 
-*Engineering secure, scalable and future-focused digital systems.*
+---
 
-[Website](https://forgeandfangstudio.com) · [LinkedIn](https://www.linkedin.com/in/forgeandfangstudio) · [Email](mailto:forgeandfang@mail.com) · [GitHub](https://github.com/ForgeAndFangStudio)
+<!-- 3D Profile Visual Divider -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/classic/wall-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/classic/wall-light.svg">
+    <img src="./assets/classic/wall-dark.svg" alt="3D Profile Visualization" width="100%" style="max-width: 100%; height: auto;">
+  </picture>
+</p>
 
-</div>
+## 🧭 Ops Manifesto
+We deliver:
+- 🔐 **Security-first architectures**
+- ⚙️ **Full-stack engineering**
+- 🎨 **Next-gen design systems**
 
-<br/>
+Our code is forged in fire — quality > quantity.
 
-## ◆ Engineering activity
+---
 
+## 🛠️ Arsenal & Stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,nginx,aws,azure,gcp,terraform,postgres,redis,python,go,ts,react,nextjs,tailwind,figma,git,githubactions&perline=10" />
+</p>
+
+---
+
+## 📊 Live Intel Feed
+<p align="center"><sub>Daily refresh · public calendar totals include shared private contribution counts, not private repository details. Language statistics cover public owned repositories only.</sub></p>
+<p align="center">
+  <img height="165" src="./assets/classic/intel.svg" alt="Aggregate GitHub contribution totals" />
+  <img height="165" src="./assets/classic/streak.svg" alt="GitHub contribution streak" />
+</p>
+
+<p align="center">
+  <img height="165" src="./assets/classic/languages.svg" alt="Languages across public owned repositories" />
+</p>
+
+<p align="center">
+  <img src="./assets/classic/trophies.svg" alt="Verified contribution milestone indicators" width="880" />
+</p>
+
+---
+
+## 📊 Advanced Metrics Dashboard
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg">
-    <img src="./assets/activity-dark.svg" alt="Forge and Fang Studios contribution dashboard: annual totals, active days, recent activity, streak and contribution heatmap." width="920" />
+    <img src="./assets/activity-dark.svg" alt="Advanced Metrics Dashboard" width="100%" style="max-width: 100%; height: auto;">
   </picture>
 </p>
 
-[View live GitHub contribution activity ↗](https://github.com/ForgeAndFangStudio#js-contribution-activity)
-
-The dashboard refreshes daily from GitHub's public contribution calendar. It includes the aggregate counts GitHub shares for private work without exposing private repository names, code or client details.
-
 ---
 
-## ◆ What we forge
-
-| 🔐 Security | ⚙️ Engineering | 🎨 Design |
-| :--- | :--- | :--- |
-| Security-first architecture and resilient systems | Full-stack and cross-platform development | Product experiences and design systems |
-| Build with security in mind from the start. | Build for reliability, scalability and maintainability. | Build experiences that are purposeful, cohesive and memorable. |
-
-**Our code is forged in fire — quality > quantity.**
-
----
-
-## ◆ Arsenal & stack
-
+## 🏆 Black-Ops Milestones
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,nginx,aws,azure,gcp,terraform,postgres,redis,python,go,ts,react,nextjs,tailwind,figma,git,githubactions&perline=10" alt="Technologies: Linux, Docker, Kubernetes, Nginx, AWS, Azure, Google Cloud, Terraform, PostgreSQL, Redis, Python, Go, TypeScript, React, Next.js, Tailwind CSS, Figma, Git and GitHub Actions." />
+  <img src="./assets/classic/milestones.svg" alt="Actual contribution milestones" />
 </p>
 
-| Discipline | Tooling |
-| :--- | :--- |
-| **Infrastructure & cloud** | Linux · Docker · Kubernetes · Nginx · AWS · Azure · GCP · Terraform |
-| **Backend & data** | Python · Go · PostgreSQL · Redis |
-| **Frontend & product** | TypeScript · React · Next.js · Tailwind CSS · Figma |
-| **Delivery & automation** | Git · GitHub Actions |
+---
+
+## ⚡ Neural Pulse Visuals
+<p align="center">
+  <!-- Activity graph (cyberpunk theme) -->
+  <img
+    src="./assets/classic/pulse.svg"
+    alt="ForgeAndFangStudio activity graph" />
+</p>
+
+<p align="center">
+  <!-- Streak (reinforced cyber look) -->
+  <img
+    src="./assets/classic/streak.svg"
+    alt="ForgeAndFangStudio GitHub streak" />
+</p>
 
 ---
 
-## ◆ Build with us
+## 🐍 Code Contribution Matrix
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/classic/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/classic/snake-light.svg">
+    <img src="./assets/classic/snake-dark.svg" alt="Code Contribution Snake Animation" height="200">
+  </picture>
+</p>
 
-Have a project in mind? Let's discuss your goals, architecture and the experience you want to deliver.
+---
 
-- 🌐 [forgeandfangstudio.com](https://forgeandfangstudio.com)
-- ✉️ [forgeandfang@mail.com](mailto:forgeandfang@mail.com)
+## 📡 Comm Links
+- 🌐 [Website](https://forgeandfangstudio.com)
+- ✉️ [Email](mailto:forgeandfang@mail.com)
 - 🔗 [LinkedIn](https://www.linkedin.com/in/forgeandfangstudio)
 
-<div align="center">
+> “Breaking boundaries. Securing systems. Engineering the future.”
 
-*Breaking boundaries. Securing systems. Engineering the future.*
+---
 
-</div>
+<!-- Cyberpunk neon footer -->
+<p align="center">
+  <img src="./assets/classic/neon-footer.svg" alt="" width="100%" />
+</p>

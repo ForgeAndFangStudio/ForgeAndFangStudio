@@ -133,9 +133,15 @@ def main():
             markup=response.read(2_000_000).decode("utf-8")
     daily=parse_calendar(markup)
     validate_year(daily,dt.datetime.now(dt.timezone.utc).date())
+    from classic_widgets import widgets, public_languages
+    visuals=widgets(daily,public_languages(ACCOUNT))
     for theme in THEMES:
-        target=ROOT/"assets"/f"activity-{theme}.svg"
-        target.write_text(render(daily,theme),encoding="utf-8")
+        visuals[f"activity-{theme}.svg"]=render(daily,theme)
+    directory=ROOT/"assets"/"classic"
+    directory.mkdir(exist_ok=True)
+    for name,svg in visuals.items():
+        target=(ROOT/"assets" if name.startswith("activity-") else directory)/name
+        target.write_text(svg,encoding="utf-8")
     print(f"Validated {len(daily)} dates; {summarize(daily)}; through {max(daily)}")
 
 if __name__=="__main__": main()
