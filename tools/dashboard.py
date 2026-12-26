@@ -103,17 +103,20 @@ def summarize(daily):
 def render(daily,theme):
     c=THEMES[theme]; s=summarize(daily)
     days=list(sorted(daily)); first=days[0]; last=days[-1]
-    years=group_by_year(daily); extra=140*(len(years)-1); height=390+extra
+    from timeline import compact
+    from classic_widgets import gap_strip,DARK,LIGHT
+    cells,gaps,years=compact(daily); extra=0; height=390
+    width=max(920,115+14*(max([col for _,col,_,_ in cells]+[col+1 for col,_,_ in gaps])+1))
     peak=max(daily.values())
     def rect(x,y,w,h,fill,rx=0,stroke=None):
         return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" fill="{fill}"'+(f' stroke="{stroke}"' if stroke else '')+'/>'
     def txt(x,y,value,size=14,color=None,weight=400):
         return f'<text x="{x}" y="{y}" font-size="{size}" fill="{color or c["text"]}" font-weight="{weight}">{escape(str(value))}</text>'
     shapes=[
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="920" height="{height}" viewBox="0 0 920 {height}" role="img" aria-labelledby="title desc" font-family="system-ui, -apple-system, Segoe UI, sans-serif">',
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc" font-family="system-ui, -apple-system, Segoe UI, sans-serif">',
         '<title id="title">Forge &amp; Fang Studios — GitHub contribution activity</title>',
         f'<desc id="desc">{s["total"]} contributions, {s["active"]} active days, {s["recent"]} in the latest 30 days, since {first.isoformat()}, based on public GitHub calendar totals including private counts GitHub exposes.</desc>',
-        rect(1,1,918,height-2,c["bg"],18,c["border"]),rect(25,25,4,42,c["accent"],2),
+        rect(1,1,width-2,height-2,c["bg"],18,c["border"]),rect(25,25,4,42,c["accent"],2),
         txt(43,36,"FORGE & FANG  /  FIELD NOTES",12,c["cyan"],700),
         txt(43,64,"Engineering activity",26,c["text"],700),
         txt(675,39,last.strftime("CALENDAR THROUGH %d %b %Y").upper(),11,c["mute"],600)]
@@ -125,25 +128,18 @@ def render(daily,theme):
                        txt(x+14,136,value,27,c["accent"],700),txt(x+14,155,note,11,c["mute"])])
     shapes.extend([txt(27,194,"ALL-TIME CONTRIBUTION MATRIX",12,c["text"],700),
                    txt(27,340+extra,f"Coverage: {first:%d %b %Y} – {last:%d %b %Y}",12,c["mute"]),
-                   txt(27,361+extra,"Public GitHub calendar · includes private activity counts only when shared.",12,c["mute"])])
-    stride=14; left=97
-    for i,(year,year_days) in enumerate(years.items()):
-        top=222+i*140; start=min(year_days)
-        sunday=start-dt.timedelta(days=(start.weekday()+1)%7)
-        shapes.append(txt(27,top-8,str(year),11,c["cyan"],700))
-        for label,row in (("Mon",1),("Wed",3),("Fri",5)):
-            shapes.append(txt(50,top+row*stride+10,label,10,c["mute"]))
-        months=set()
-        for day,value in year_days.items():
-            delta=(day-sunday).days; col,row=divmod(delta,7)
-            x,y=left+col*stride,top+row*stride
-            key=(day.year,day.month)
-            if key not in months and (day.day==1 or (day==start and day.day<=15)):
-                shapes.append(txt(x,top-8,day.strftime("%b"),10,c["mute"]))
-                months.add(key)
-            level=0 if value==0 else min(4,1+int(4*(value-1)/max(1,peak)))
-            label=f"{day.isoformat()}: {value} contributions"
-            shapes.append(f'<rect x="{x}" y="{y}" width="11" height="11" rx="2" fill="{c["levels"][level]}"><title>{escape(label)}</title></rect>')
+                   txt(27,361+extra,"All public + shared private activity · // = omitted zero-activity weeks.",12,c["mute"])])
+    stride=max(14,min(20,760//(max([col for _,col,_,_ in cells]+[col+1 for col,_,_ in gaps])+1)));left=97;top=222
+    for col,year in years:shapes.append(txt(left+col*stride,top-8,str(year),11,c["cyan"],700))
+    for label,row in (("Mon",1),("Wed",3),("Fri",5)):
+        shapes.append(txt(50,top+row*14+10,label,10,c["mute"]))
+    for col,first,last in gaps:
+        gap_strip(shapes,left+col*stride,top,2*stride-3,7*14-3,first,last,DARK if theme=="dark" else LIGHT)
+    for day,col,row,value in cells:
+        x,y=left+col*stride,top+row*14
+        level=0 if value==0 else min(4,1+int(4*(value-1)/max(1,peak)))
+        label=f"{day.isoformat()}: {value} contributions"
+        shapes.append(f'<rect x="{x}" y="{y}" width="{stride-3}" height="{min(14,stride-3)}" rx="2" fill="{c["levels"][level]}"><title>{escape(label)}</title></rect>')
     shapes.append(txt(686,342+extra,"Less",11,c["mute"]))
     for i,color in enumerate(c["levels"]): shapes.append(rect(720+i*15,330+extra,11,11,color,2))
     shapes.append(txt(802,342+extra,"More",11,c["mute"]))

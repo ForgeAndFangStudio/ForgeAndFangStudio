@@ -25,80 +25,114 @@ def shade(value,peak,dark):
     colors=("#221a36","#46327a","#a238bb","#ee487c","#39ff14") if dark else ("#dce9e8","#a9dba9","#77bc75","#38a357","#167c3b")
     i=0 if value==0 else min(4,1+int(4*(value-1)/max(1,peak)))
     return colors[i]
-def ordered(daily):
-    startday=min(daily); sunday=startday-dt.timedelta(days=(startday.weekday()+1)%7)
-    return [(d,(d-sunday).days//7,(d-sunday).days%7,v) for d,v in sorted(daily.items())]
+def gap_strip(s,x,y,w,h,first,last,p):
+    from timeline import gap_label,gap_description
+    ident=f"gap-{first:%Y%m%d}"
+    s.append(f'<g><title>{gap_description(first,last)}</title><defs><linearGradient id="{ident}"><stop stop-color="{p["edge"]}" stop-opacity=".95"/><stop offset=".5" stop-color="{p["edge"]}" stop-opacity=".08"/><stop offset="1" stop-color="{p["edge"]}" stop-opacity=".95"/></linearGradient></defs>')
+    s.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="3" fill="url(#{ident})"/>')
+    s.append(t(x+w/2,y+h/2-4,"//",14,p["cyan"],700,"middle"))
+    s.append(t(x+w/2,y+h/2+12,gap_label(first,last),10,p["muted"],700,"middle"))
+    s.append('</g>')
 
-def wall_panel_height(daily):
-    return max(465,150+max(col for _,col,_,_ in ordered(daily))*11+79+70)
-
-def wall_panel(daily,theme,peak):
+def wall(daily,theme):
     from dashboard import summarize
+    from timeline import compact,gap_description,gap_label
     p=DARK if theme=="dark" else LIGHT
-    stats=summarize(daily)
-    height=wall_panel_height(daily)
-    s=start(1280,height,"3D contribution wall",p)
-    s+=[t(35,43,"FORGE & FANG STUDIOS",17,p["cyan"],700),t(35,74,f"3D CONTRIBUTION WALL · {min(daily).year}",28,p["fg"],700),
-        t(1245,39,f"{min(daily):%d %b %Y} – {max(daily):%d %b %Y}",12,p["muted"],400,"end")]
-    # As in the original wall, calendar position follows the seasonal color spectrum;
-    # elevation alone encodes actual contribution count, zero days stay flat.
-    for d,c,r,v in sorted(ordered(daily),key=lambda x:x[1]+x[2]):
-        x,y=150+c*20-r*18,150+c*11+r*10
+    cells,gaps,years=compact(daily);peak=max(daily.values())
+    lastcol=max([c for _,c,_,_ in cells]+[c+1 for c,_,_ in gaps])
+    stretch=max(1,min(1.6,36/max(1,lastcol)))
+    width=max(1280,int((150+lastcol*20)*stretch+420));height=max(590,250+lastcol*11+95)
+    stats=summarize(daily);s=start(width,height,"All-time 3D contribution history",p)
+    s+=[t(35,42,"FORGE & FANG STUDIOS",17,p["cyan"],700),
+        t(35,75,"3D CONTRIBUTION WALL · ALL TIME",28,p["fg"],700),
+        t(width-35,38,f"{min(daily):%d %b %Y} – {max(daily):%d %b %Y}",12,p["muted"],400,"end")]
+    # One diagonal calendar; zero-only multi-week gaps become fading break markers.
+    s.append(f'<g transform="scale({stretch:.4f} 1)">')
+    for c,first,last in gaps:
+        x,y=150+c*20,210+c*11
+        s.append(f'<g><title>{gap_description(first,last)}</title><defs><linearGradient id="wallgap-{c}" x1="0" y1="0" x2="1" y2="1"><stop stop-color="{p["edge"]}"/><stop offset=".5" stop-color="{p["bg"]}" stop-opacity=".12"/><stop offset="1" stop-color="{p["edge"]}"/></linearGradient></defs>')
+        s.append(polygon([(x,y),(x+36,y+20),(x-88,y+90),(x-124,y+70)],f"url(#wallgap-{c})"))
+        s.append("</g>")
+    for d,c,r,v in sorted(cells,key=lambda x:x[1]+x[2]):
+        x,y=150+c*20-r*18,210+c*11+r*10
         h=2+(v/max(1,peak))**.60*105
         a,b,cc,dd=(x,y-h),(x+18,y+10-h),(x+1,y+19-h),(x-17,y+9-h)
-        hue=(.02+c/52*.88)%1
+        hue=(.02+(c/max(1,lastcol))*.88)%1
         rgb=colorsys.hsv_to_rgb(hue,.88 if v else .62,
             (.55+.45*(v/max(1,peak)) if v else .24) if theme=="dark" else (.65+.35*(v/max(1,peak)) if v else .90))
         color="#"+"".join(f"{round(vv*255):02x}" for vv in rgb)
         s.append(f'<g><title>{d.isoformat()}: {v} contributions</title>')
-        s.append(polygon([b,cc,(cc[0],cc[1]+h),(b[0],b[1]+h)],dim(color,.52)))
-        s.append(polygon([dd,cc,(cc[0],cc[1]+h),(dd[0],dd[1]+h)],dim(color,.72)))
-        s.append(polygon([a,b,cc,dd],color));s.append('</g>')
-    s+=[f'<rect x="858" y="100" width="350" height="224" rx="12" fill="{p["panel"]}" stroke="{p["edge"]}"/>',
-        t(880,134,"ENGINEERING SIGNAL",16,p["cyan"],700)]
-    for i,(label,val) in enumerate([("Year contributions",stats["total"]),("Active days",stats["active"]),("Last 30 days of year",stats["recent"]),("Best day",max(daily.values())),("Longest streak",f'{stats["longest"]} days')]):
-        y=170+i*30;s.extend([t(880,y,label,14,p["muted"]),t(1185,y,val,18,p["green"],700,"end")])
-    s+=[t(640,height-40,f'{stats["total"]} contributions',24,p["green"],700,"middle"),
-        t(640,height-15,"Public GitHub calendar · private activity counts only when shared · column height = contributions",13,p["muted"],400,"middle")]
-    return finish(s)
-def wall(daily,theme):
-    from dashboard import group_by_year,summarize
-    p=DARK if theme=="dark" else LIGHT
-    years=group_by_year(daily);height=110+sum(wall_panel_height(d) for d in years.values())
-    s=start(1280,height,"All-time 3D contribution history",p)
-    counts=summarize(daily)
-    s+=[t(35,38,"FORGE & FANG STUDIOS · ALL-TIME CONTRIBUTIONS",18,p["cyan"],700),
-        t(35,72,f'{counts["total"]} contributions since account creation',28,p["green"],700),
-        t(1245,38,f"Calendar through {max(daily):%d %b %Y}",12,p["muted"],400,"end"),
-        t(1245,70,f"{min(daily):%d %b %Y} – {max(daily):%d %b %Y}",13,p["muted"],400,"end")]
-    peak=max(daily.values())
-    offset=100
-    for year,values in years.items():
-        svg=wall_panel(values,theme,peak)
-        s.append(f'<g transform="translate(0 {offset})">'+svg.split(">",1)[1].rsplit("</svg>",1)[0]+"</g>")
-        offset+=wall_panel_height(values)
+        s.extend([polygon([b,cc,(cc[0],cc[1]+h),(b[0],b[1]+h)],dim(color,.52)),
+                  polygon([dd,cc,(cc[0],cc[1]+h),(dd[0],dd[1]+h)],dim(color,.72)),
+                  polygon([a,b,cc,dd],color),'</g>'])
+    s.append("</g>")
+    for c,first,last in gaps:
+        x,y=(150+c*20-124)*stretch,210+c*11+70
+        s.append(f'<path d="M{x:.1f} {y:.1f} l-18 15" stroke="{p["cyan"]}" stroke-width="1.5" stroke-dasharray="3 3"/>')
+        s.append(t(x-25,y+22,f"// {gap_label(first,last)} omitted",11,p["cyan"],700,"end"))
+    for c,year in years:
+        x,y=(174+c*20)*stretch,132+c*11
+        s.append(f'<g transform="translate({x} {y}) rotate(29)">{t(0,0,year,15,p["cyan"],700)}</g>')
+    panelx=width-372
+    s += [f'<rect x="{panelx}" y="100" width="337" height="224" rx="12" fill="{p["panel"]}" stroke="{p["edge"]}"/>',
+          t(panelx+22,134,"ENGINEERING SIGNAL",16,p["cyan"],700)]
+    for i,(label,val) in enumerate([("All-time contributions",stats["total"]),("Active days",stats["active"]),("Last 30 days",stats["recent"]),("Best day",peak),("Longest streak",f'{stats["longest"]} days')]):
+        y=170+i*30;s.extend([t(panelx+22,y,label,14,p["muted"]),t(width-57,y,val,18,p["green"],700,"end")])
+    s += [t(width/2,height-47,f'{stats["total"]} contributions since account creation',24,p["green"],700,"middle"),
+          t(width/2,height-22,"All public + shared private activity · // marks omitted zero-activity weeks · bar height = count",12,p["muted"],400,"middle")]
     return finish(s)
 
 def snake(daily,theme):
-    from dashboard import group_by_year
-    p=DARK if theme=="dark" else LIGHT; peak=max(daily.values())
-    years=group_by_year(daily);height=48+145*len(years)
-    s=start(880,height,"All-time animated contribution snake",p)
-    s.append(t(20,23,"CODE CONTRIBUTION MATRIX · ALL TIME",12,p["cyan"],700))
-    for i,(year,year_days) in enumerate(years.items()):
-        top=38+i*145; coordinates=[]
-        s.append(t(20,top+53,str(year),10,p["muted"],700))
-        for day,col,row,value in ordered(year_days):
-            x,y=60+col*15,top+row*15
-            s.append(f'<rect x="{x}" y="{y}" width="12" height="12" rx="2" fill="{shade(value,peak,theme=="dark")}"><title>{day.isoformat()}: {value} contributions</title></rect>')
-            coordinates.append((col,row,x+6,y+6))
-        points=[(x,y) for col,row,x,y in sorted(coordinates,key=lambda c:(c[0],c[1] if c[0]%2==0 else -c[1]))]
-        if points:
-            path="M "+" L ".join(f"{x},{y}" for x,y in points)
-            s.append(f'<path d="{path}" fill="none" stroke="{p["pink"]}" stroke-width="7" opacity=".12" stroke-linecap="round" stroke-linejoin="round"/>')
-            length=sum(math.hypot(b[0]-a[0],b[1]-a[1]) for a,b in zip(points,points[1:]))
-            s.append(f'<style>@keyframes crawl{i}{{from{{stroke-dashoffset:60}}to{{stroke-dashoffset:-{length:.1f}}}}}.snake{i}{{animation:crawl{i} 35s linear infinite}}@media(prefers-reduced-motion:reduce){{.snake{i}{{animation:none;stroke-dashoffset:0}}}}</style><path class="snake{i}" d="{path}" fill="none" stroke="#ad50ff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="60 {length+60:.1f}" stroke-dashoffset="0"/>')
-    s+= [t(20,height-15,f"{min(daily):%d %b %Y} – {max(daily):%d %b %Y} · {sum(daily.values())} contributions · animation visualizes the calendar",10,p["muted"])]
+    from timeline import compact,snake_route
+    p=DARK if theme=="dark" else LIGHT;peak=max(daily.values())
+    cells,gaps,years=compact(daily)
+    lastcol=max([c for _,c,_,_ in cells]+[c+1 for c,_,_ in gaps]);stride=max(15,min(28,780//(lastcol+1)));size=stride-3
+    width=max(880,60+(lastcol+1)*stride+28);height=97+7*stride
+    top=55;left=(width-(lastcol+1)*stride)//2; s=start(width,height,"All-time animated contribution snake",p)
+    s.append(t(20,24,"CODE CONTRIBUTION MATRIX · ALL TIME",12,p["cyan"],700))
+    s.append(t(width-20,24,f"{sum(daily.values())} contributions",12,p["green"],700,"end"))
+    for c,year in years:s.append(t(left+c*stride,top-9,year,10,p["muted"],700))
+    for c,first,last in gaps:gap_strip(s,left+c*stride,top,2*stride-3,7*stride-3,first,last,p)
+    # A continuous serpentine path visits each real cell exactly once; it never revisits a coordinate.
+    route=snake_route(cells)
+    points=[(left+c*stride+size/2,top+r*stride+size/2) for _,c,r,_ in route]
+    points.insert(0,(points[0][0]-stride,points[0][1]))
+    distances=[0.]
+    for a,b in zip(points,points[1:]):distances.append(distances[-1]+math.hypot(b[0]-a[0],b[1]-a[1]))
+    total=distances[-1];travel=max(10.,min(75.,total/62));duration=travel+2
+    times=[d/total*travel/duration for d in distances]
+    arrivals={cell[0]:times[i+1] for i,cell in enumerate(route)}
+    # A muted empty tile remains after each real food tile disappears.
+    for d,c,r,v in cells:
+        x,y=left+c*stride,top+r*stride
+        s.append(f'<rect x="{x}" y="{y}" width="{size}" height="{size}" rx="3" fill="{shade(0,peak,theme=="dark")}"><title>{d.isoformat()}: {v} contributions</title></rect>')
+        if v:
+            hit=arrivals[d]
+            s.append(f'<rect class="food" x="{x}" y="{y}" width="{size}" height="{size}" rx="3" fill="{shade(v,peak,theme=="dark")}"><animate attributeName="opacity" values="1;0;0" keyTimes="0;{hit:.8f};1" calcMode="discrete" dur="{duration:.4f}s" repeatCount="indefinite"/></rect>')
+    path="M "+" L ".join(f"{x},{y}" for x,y in points)
+    # Growth is measured in eaten contribution cells, not fictitious commits. Unique path
+    # makes the trail collision-free, with a short end hold before all cells reset.
+    eaten=0;lengths=[0.];offsets=[0.]
+    for i,(_,_,_,v) in enumerate(route,1):
+        eaten+=bool(v)
+        body=min(distances[i],stride*(1+eaten*.45))
+        lengths.append(body);offsets.append(body-distances[i])
+    keytimes=";".join(f"{v:.8f}" for v in times+[1.])
+    dashvals=";".join(f"{v:.4f} {total+stride:.4f}" for v in lengths+[lengths[-1]])
+    offsetsvals=";".join(f"{v:.4f}" for v in offsets+[offsets[-1]])
+    dur=f'{duration:.4f}s'
+    s.append(f'<g class="animated-snake"><path class="snake-body" d="{path}" fill="none" stroke="#ad50ff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0 {total+stride:.4f}"><animate attributeName="stroke-dasharray" values="{dashvals}" keyTimes="{keytimes}" dur="{dur}" repeatCount="indefinite"/><animate attributeName="stroke-dashoffset" values="{offsetsvals}" keyTimes="{keytimes}" dur="{dur}" repeatCount="indefinite"/></path>')
+    # Same arrival times as the cell-eating sequence; SMIL works in browser SVG images.
+    motions=";".join(f"{d/total:.8f}" for d in distances+[total])
+    s.append(f'<g><circle r="6" fill="#dba3ff"/><circle cx="2" cy="-2" r="1.2" fill="#210d36"/><circle cx="2" cy="2" r="1.2" fill="#210d36"/><animateMotion path="{path}" keyPoints="{motions}" keyTimes="{keytimes}" calcMode="linear" rotate="auto" dur="{dur}" repeatCount="indefinite"/></g></g>')
+    s.append('<style>@media(prefers-reduced-motion:reduce){.animated-snake,.food{display:none}}</style>')
+    # Keep one static colored calendar visible in reduced-motion mode.
+    s.append('<g class="static-food" style="display:none">')
+    for d,c,r,v in cells:
+        if v:s.append(rect(left+c*stride,top+r*stride,size,size,shade(v,peak,theme=="dark")))
+    s.append('</g><style>@media(prefers-reduced-motion:reduce){.static-food{display:inline!important}}</style>')
+    s += [t(20,height-24,f"{min(daily):%d %b %Y} – {max(daily):%d %b %Y} · // = omitted zero-activity weeks",10,p["muted"]),
+          t(20,height-9,"Snake eats one active-day tile and grows; the board resets at the end.",10,p["muted"])]
     return finish(s)
 def mini(title,subtitle,rows,width=440,height=185):
     p=DARK;s=start(width,height,title,p)
