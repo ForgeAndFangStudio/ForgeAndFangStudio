@@ -28,7 +28,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/classic/wall-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/classic/wall-light.svg">
-    <img src="./assets/classic/wall-dark.svg" alt="3D Profile Visualization" width="100%" style="max-width: 100%; height: auto;">
+    <img src="./assets/classic/wall-dark.svg" alt="All-time 3D contribution history since account creation" width="100%" style="max-width: 100%; height: auto;">
   </picture>
 </p>
 
@@ -50,7 +50,7 @@ Our code is forged in fire — quality > quantity.
 ---
 
 ## 📊 Live Intel Feed
-<p align="center"><sub>Daily refresh · public calendar totals include shared private contribution counts, not private repository details. Language statistics cover public owned repositories only.</sub></p>
+<p align="center"><sub>Daily refresh · full history from account creation, including shared private contribution counts, not private repository details. Language statistics cover public owned repositories only.</sub></p>
 <p align="center">
   <img height="165" src="./assets/classic/intel.svg" alt="Aggregate GitHub contribution totals" />
   <img height="165" src="./assets/classic/streak.svg" alt="GitHub contribution streak" />
@@ -106,7 +106,7 @@ Our code is forged in fire — quality > quantity.
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/classic/snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/classic/snake-light.svg">
-    <img src="./assets/classic/snake-dark.svg" alt="Code Contribution Snake Animation" height="200">
+    <img src="./assets/classic/snake-dark.svg" alt="All-time Code Contribution Snake Animation" width="100%" style="max-width: 100%; height: auto;">
   </picture>
 </p>
 

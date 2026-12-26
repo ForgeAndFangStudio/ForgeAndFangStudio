@@ -28,13 +28,17 @@ def ordered(daily):
     startday=min(daily); sunday=startday-dt.timedelta(days=(startday.weekday()+1)%7)
     return [(d,(d-sunday).days//7,(d-sunday).days%7,v) for d,v in sorted(daily.items())]
 
-def wall(daily,theme):
+def wall_panel_height(daily):
+    return max(465,150+max(col for _,col,_,_ in ordered(daily))*11+79+70)
+
+def wall_panel(daily,theme,peak):
     from dashboard import summarize
     p=DARK if theme=="dark" else LIGHT
-    peak=max(daily.values()); stats=summarize(daily)
-    s=start(1280,850,"3D contribution wall",p)
-    s+=[t(35,43,"FORGE & FANG STUDIOS",17,p["cyan"],700),t(35,74,"3D CONTRIBUTION WALL",28,p["fg"],700),
-        t(1245,39,f"Calendar through {max(daily):%d %b %Y}",12,p["muted"],400,"end")]
+    stats=summarize(daily)
+    height=wall_panel_height(daily)
+    s=start(1280,height,"3D contribution wall",p)
+    s+=[t(35,43,"FORGE & FANG STUDIOS",17,p["cyan"],700),t(35,74,f"3D CONTRIBUTION WALL · {min(daily).year}",28,p["fg"],700),
+        t(1245,39,f"{min(daily):%d %b %Y} – {max(daily):%d %b %Y}",12,p["muted"],400,"end")]
     # As in the original wall, calendar position follows the seasonal color spectrum;
     # elevation alone encodes actual contribution count, zero days stay flat.
     for d,c,r,v in sorted(ordered(daily),key=lambda x:x[1]+x[2]):
@@ -51,27 +55,49 @@ def wall(daily,theme):
         s.append(polygon([a,b,cc,dd],color));s.append('</g>')
     s+=[f'<rect x="858" y="100" width="350" height="224" rx="12" fill="{p["panel"]}" stroke="{p["edge"]}"/>',
         t(880,134,"ENGINEERING SIGNAL",16,p["cyan"],700)]
-    for i,(label,val) in enumerate([("Total contributions",stats["total"]),("Active days",stats["active"]),("Latest 30 days",stats["recent"]),("Best day",peak),("Current streak",f'{stats["streak"]} days')]):
+    for i,(label,val) in enumerate([("Year contributions",stats["total"]),("Active days",stats["active"]),("Last 30 days of year",stats["recent"]),("Best day",max(daily.values())),("Longest streak",f'{stats["longest"]} days')]):
         y=170+i*30;s.extend([t(880,y,label,14,p["muted"]),t(1185,y,val,18,p["green"],700,"end")])
-    s+=[t(640,809,f'{stats["total"]} contributions',24,p["green"],700,"middle"),
-        t(640,833,"Public GitHub calendar · private activity counts only when shared · column height = contributions",13,p["muted"],400,"middle")]
+    s+=[t(640,height-40,f'{stats["total"]} contributions',24,p["green"],700,"middle"),
+        t(640,height-15,"Public GitHub calendar · private activity counts only when shared · column height = contributions",13,p["muted"],400,"middle")]
     return finish(s)
+def wall(daily,theme):
+    from dashboard import group_by_year,summarize
+    p=DARK if theme=="dark" else LIGHT
+    years=group_by_year(daily);height=110+sum(wall_panel_height(d) for d in years.values())
+    s=start(1280,height,"All-time 3D contribution history",p)
+    counts=summarize(daily)
+    s+=[t(35,38,"FORGE & FANG STUDIOS · ALL-TIME CONTRIBUTIONS",18,p["cyan"],700),
+        t(35,72,f'{counts["total"]} contributions since account creation',28,p["green"],700),
+        t(1245,38,f"Calendar through {max(daily):%d %b %Y}",12,p["muted"],400,"end"),
+        t(1245,70,f"{min(daily):%d %b %Y} – {max(daily):%d %b %Y}",13,p["muted"],400,"end")]
+    peak=max(daily.values())
+    offset=100
+    for year,values in years.items():
+        svg=wall_panel(values,theme,peak)
+        s.append(f'<g transform="translate(0 {offset})">'+svg.split(">",1)[1].rsplit("</svg>",1)[0]+"</g>")
+        offset+=wall_panel_height(values)
+    return finish(s)
+
 def snake(daily,theme):
+    from dashboard import group_by_year
     p=DARK if theme=="dark" else LIGHT; peak=max(daily.values())
-    s=start(880,192,"Animated contribution snake",p)
-    s.append(t(20,23,"CODE CONTRIBUTION MATRIX",12,p["cyan"],700))
-    coordinates=[]
-    for day,col,row,value in ordered(daily):
-        x,y=48+col*15,38+row*15
-        s.append(f'<rect x="{x}" y="{y}" width="12" height="12" rx="2" fill="{shade(value,peak,theme=="dark")}"><title>{day.isoformat()}: {value} contributions</title></rect>')
-        coordinates.append((col,row,x+6,y+6))
-    points=[(x,y) for col,row,x,y in sorted(coordinates,key=lambda c:(c[0],c[1] if c[0]%2==0 else -c[1]))]
-    if points:
-        path="M "+" L ".join(f"{x},{y}" for x,y in points)
-        s.append(f'<path d="{path}" fill="none" stroke="{p["pink"]}" stroke-width="7" opacity=".12" stroke-linecap="round" stroke-linejoin="round"/>')
-        length=sum(math.hypot(b[0]-a[0],b[1]-a[1]) for a,b in zip(points,points[1:]))
-        s.append(f'<style>@keyframes crawl{{from{{stroke-dashoffset:60}}to{{stroke-dashoffset:-{length:.1f}}}}}.snake{{animation:crawl 35s linear infinite}}@media(prefers-reduced-motion:reduce){{.snake{{animation:none;stroke-dashoffset:0}}}}</style><path class="snake" d="{path}" fill="none" stroke="#ad50ff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="60 {length+60:.1f}" stroke-dashoffset="0"/>')
-    s+= [t(20,172,f"ACTIVITY THROUGH {max(daily):%d %b %Y} · {sum(daily.values())} contributions · animation visualizes the calendar",10,p["muted"])]
+    years=group_by_year(daily);height=48+145*len(years)
+    s=start(880,height,"All-time animated contribution snake",p)
+    s.append(t(20,23,"CODE CONTRIBUTION MATRIX · ALL TIME",12,p["cyan"],700))
+    for i,(year,year_days) in enumerate(years.items()):
+        top=38+i*145; coordinates=[]
+        s.append(t(20,top+53,str(year),10,p["muted"],700))
+        for day,col,row,value in ordered(year_days):
+            x,y=60+col*15,top+row*15
+            s.append(f'<rect x="{x}" y="{y}" width="12" height="12" rx="2" fill="{shade(value,peak,theme=="dark")}"><title>{day.isoformat()}: {value} contributions</title></rect>')
+            coordinates.append((col,row,x+6,y+6))
+        points=[(x,y) for col,row,x,y in sorted(coordinates,key=lambda c:(c[0],c[1] if c[0]%2==0 else -c[1]))]
+        if points:
+            path="M "+" L ".join(f"{x},{y}" for x,y in points)
+            s.append(f'<path d="{path}" fill="none" stroke="{p["pink"]}" stroke-width="7" opacity=".12" stroke-linecap="round" stroke-linejoin="round"/>')
+            length=sum(math.hypot(b[0]-a[0],b[1]-a[1]) for a,b in zip(points,points[1:]))
+            s.append(f'<style>@keyframes crawl{i}{{from{{stroke-dashoffset:60}}to{{stroke-dashoffset:-{length:.1f}}}}}.snake{i}{{animation:crawl{i} 35s linear infinite}}@media(prefers-reduced-motion:reduce){{.snake{i}{{animation:none;stroke-dashoffset:0}}}}</style><path class="snake{i}" d="{path}" fill="none" stroke="#ad50ff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="60 {length+60:.1f}" stroke-dashoffset="0"/>')
+    s+= [t(20,height-15,f"{min(daily):%d %b %Y} – {max(daily):%d %b %Y} · {sum(daily.values())} contributions · animation visualizes the calendar",10,p["muted"])]
     return finish(s)
 def mini(title,subtitle,rows,width=440,height=185):
     p=DARK;s=start(width,height,title,p)
@@ -83,7 +109,7 @@ def mini(title,subtitle,rows,width=440,height=185):
 def trophies(daily,stats):
     p=DARK
     s=start(880,128,"Activity achievements",p)
-    items=[("TOTAL",stats["total"]),("ACTIVE DAYS",stats["active"]),("LAST 30 DAYS",stats["recent"]),("STREAK",stats["streak"]),("BEST STREAK",stats["longest"]),("PEAK DAY",max(daily.values()))]
+    items=[("ALL-TIME TOTAL",stats["total"]),("ACTIVE DAYS",stats["active"]),("LAST 30 DAYS",stats["recent"]),("STREAK",stats["streak"]),("BEST STREAK",stats["longest"]),("PEAK DAY",max(daily.values()))]
     for i,(label,n) in enumerate(items):
         x=76+i*145
         s.append(f'<circle cx="{x}" cy="38" r="19" fill="{p["panel"]}" stroke="{p["green"]}"/>')
@@ -125,12 +151,12 @@ def widgets(daily,languages):
     return {
         "wall-dark.svg":wall(daily,"dark"),"wall-light.svg":wall(daily,"light"),
         "snake-dark.svg":snake(daily,"dark"),"snake-light.svg":snake(daily,"light"),
-        "intel.svg":mini("Live Intel Feed","Public calendar contributions",[
+        "intel.svg":mini("Live Intel Feed","All-time public calendar contributions",[
             ("Total contributions",s["total"]),("Active days",s["active"]),("Last 30 days",s["recent"]),("Data through",f"{max(daily):%d %b %Y}")]),
-        "streak.svg":mini("GitHub Activity Streak","Derived from public calendar",[
+        "streak.svg":mini("GitHub Activity Streak","All-time public calendar",[
             ("Current streak",f'{s["streak"]} days'),("Longest streak",f'{s["longest"]} days'),("Active days",s["active"]),("Total contributions",s["total"])]),
         "languages.svg":language_card(languages),"trophies.svg":trophies(daily,s),
-        "milestones.svg":mini("Black-Ops Milestones","Actual public contribution statistics",[
+        "milestones.svg":mini("Black-Ops Milestones","All-time public contribution statistics",[
             ("Best day",max(daily.values())),("Longest streak",f'{s["longest"]} days'),("Active days",s["active"]),("Last 30 days",s["recent"])],width=620),
         "pulse.svg":pulse(daily)
     }
