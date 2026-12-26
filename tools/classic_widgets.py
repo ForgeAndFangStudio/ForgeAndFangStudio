@@ -4,8 +4,9 @@ import json
 import colorsys
 from html import escape
 import math
+import os
 import re
-from urllib.request import Request, urlopen
+from urllib.request import Request, HTTPRedirectHandler, build_opener
 
 DARK={"bg":"#0d0717","panel":"#170e23","edge":"#40264e","fg":"#e8e0ee","muted":"#bcabc5","green":"#39ff14","cyan":"#00f0ff","pink":"#ff507f"}
 LIGHT={"bg":"#f8fbff","panel":"#eaf2f5","edge":"#c8d6e0","fg":"#122138","muted":"#536b7e","green":"#137b36","cyan":"#007aa2","pink":"#a82b66"}
@@ -161,10 +162,29 @@ def widgets(daily,languages):
         "pulse.svg":pulse(daily)
     }
 
+def api_request(url,token=None):
+    from urllib.parse import urlsplit
+    p=urlsplit(url)
+    account="ForgeAndFangStudio"
+    if p.scheme!="https" or p.netloc!="api.github.com" or p.fragment:
+        raise ValueError("Unexpected API destination")
+    identity=p.path==f"/users/{account}" and not p.query
+    repositories=p.path==f"/users/{account}/repos" and p.query=="per_page=100&type=owner"
+    languages=re.fullmatch(f"/repos/{account}/[A-Za-z0-9_.-]+/languages",p.path) and not p.query
+    if not (identity or repositories or languages):
+        raise ValueError("Unexpected public API endpoint")
+    headers={"Accept":"application/vnd.github+json","User-Agent":"ForgeAndFangStudio-profile-dashboard/1"}
+    if token:
+        headers["Authorization"]="Bearer "+token
+    return Request(url,headers=headers,method="GET")
+
+class RejectRedirects(HTTPRedirectHandler):
+    def redirect_request(self,*args,**kwargs):
+        raise ValueError("Unexpected GitHub API redirect")
+
 def get_json(url):
-    req=Request(url,headers={"Accept":"application/vnd.github+json","User-Agent":"ForgeAndFangStudio-profile-dashboard/1"})
-    with urlopen(req,timeout=30) as r:
-        if r.geturl()!=url: raise ValueError("Unexpected API redirect")
+    req=api_request(url,os.environ.get("PROFILE_API_TOKEN"))
+    with build_opener(RejectRedirects()).open(req,timeout=30) as r:
         return json.load(r)
 def public_languages(account):
     base="https://api.github.com"

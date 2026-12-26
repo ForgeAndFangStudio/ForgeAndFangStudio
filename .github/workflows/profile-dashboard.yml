@@ -18,6 +18,8 @@ jobs:
       - name: Verify dashboard tests
         run: python3 -m unittest discover -s tests
       - name: Fetch public aggregate calendar and render both themes
+        env:
+          PROFILE_API_TOKEN: ${{ github.token }}
         run: python3 tools/dashboard.py
       - name: Commit only approved dashboard images
         run: |
