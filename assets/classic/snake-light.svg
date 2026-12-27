@@ -1,217 +1,218 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="293" viewBox="0 0 880 293" role="img" font-family="Verdana, Arial, sans-serif"><title>All-time animated contribution snake</title>
 <rect x="1" y="1" width="878" height="291" rx="9" fill="#f8fbff" stroke="#c8d6e0"/>
 <text x="20" y="24" font-size="12" fill="#007aa2" font-weight="700" text-anchor="start">CODE CONTRIBUTION MATRIX · ALL TIME</text>
-<text x="860" y="24" font-size="12" fill="#137b36" font-weight="700" text-anchor="end">410 contributions</text>
-<text x="146" y="46" font-size="10" fill="#536b7e" font-weight="700" text-anchor="start">2025</text>
-<text x="538" y="46" font-size="10" fill="#536b7e" font-weight="700" text-anchor="start">2026</text>
+<text x="860" y="24" font-size="12" fill="#137b36" font-weight="700" text-anchor="end">411 contributions</text>
+<text x="132" y="46" font-size="10" fill="#536b7e" font-weight="700" text-anchor="start">2025</text>
+<text x="524" y="46" font-size="10" fill="#536b7e" font-weight="700" text-anchor="start">2026</text>
 <g><title>54w zero-activity weeks omitted: 2025-10-26 – 2026-11-07</title><defs><linearGradient id="gap-20251026"><stop stop-color="#c8d6e0" stop-opacity=".95"/><stop offset=".5" stop-color="#c8d6e0" stop-opacity=".08"/><stop offset="1" stop-color="#c8d6e0" stop-opacity=".95"/></linearGradient></defs>
-<rect x="482" y="55" width="53" height="193" rx="3" fill="url(#gap-20251026)"/>
-<text x="508.5" y="147.5" font-size="14" fill="#007aa2" font-weight="700" text-anchor="middle">//</text>
-<text x="508.5" y="163.5" font-size="10" fill="#536b7e" font-weight="700" text-anchor="middle">54w</text>
+<rect x="468" y="55" width="53" height="193" rx="3" fill="url(#gap-20251026)"/>
+<text x="494.5" y="147.5" font-size="14" fill="#007aa2" font-weight="700" text-anchor="middle">//</text>
+<text x="494.5" y="163.5" font-size="10" fill="#536b7e" font-weight="700" text-anchor="middle">54w</text>
 </g>
-<rect x="146" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-06: 9 contributions</title></rect>
-<rect class="food" x="146" y="139" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.00732984;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="146" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-07: 19 contributions</title></rect>
-<rect class="food" x="146" y="167" width="25" height="25" rx="3" fill="#77bc75"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.01465969;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="146" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-08: 10 contributions</title></rect>
-<rect class="food" x="146" y="195" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.02198953;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="146" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-09: 0 contributions</title></rect>
-<rect x="174" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-10: 0 contributions</title></rect>
-<rect x="174" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-11: 0 contributions</title></rect>
-<rect x="174" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-12: 15 contributions</title></rect>
-<rect class="food" x="174" y="111" width="25" height="25" rx="3" fill="#77bc75"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.06596859;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="174" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-13: 11 contributions</title></rect>
-<rect class="food" x="174" y="139" width="25" height="25" rx="3" fill="#77bc75"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.05863874;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="174" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-14: 16 contributions</title></rect>
-<rect class="food" x="174" y="167" width="25" height="25" rx="3" fill="#77bc75"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.05130890;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="174" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-15: 2 contributions</title></rect>
-<rect class="food" x="174" y="195" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.04397906;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="174" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-16: 0 contributions</title></rect>
-<rect x="202" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-17: 0 contributions</title></rect>
-<rect x="202" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-18: 13 contributions</title></rect>
-<rect class="food" x="202" y="83" width="25" height="25" rx="3" fill="#77bc75"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.09528796;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="202" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-19: 2 contributions</title></rect>
-<rect class="food" x="202" y="111" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.10261780;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="202" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-20: 0 contributions</title></rect>
-<rect x="202" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-21: 0 contributions</title></rect>
-<rect x="202" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-22: 0 contributions</title></rect>
-<rect x="202" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-23: 0 contributions</title></rect>
-<rect x="230" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-24: 0 contributions</title></rect>
-<rect x="230" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-25: 0 contributions</title></rect>
-<rect x="230" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-26: 0 contributions</title></rect>
-<rect x="230" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-27: 0 contributions</title></rect>
-<rect x="230" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-28: 0 contributions</title></rect>
-<rect x="230" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-29: 0 contributions</title></rect>
-<rect x="230" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-30: 0 contributions</title></rect>
-<rect x="258" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-31: 14 contributions</title></rect>
-<rect class="food" x="258" y="55" width="25" height="25" rx="3" fill="#77bc75"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.19057592;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="258" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-01: 0 contributions</title></rect>
-<rect x="258" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-02: 0 contributions</title></rect>
-<rect x="258" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-03: 24 contributions</title></rect>
-<rect class="food" x="258" y="139" width="25" height="25" rx="3" fill="#38a357"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.21256545;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="258" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-04: 0 contributions</title></rect>
-<rect x="258" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-05: 0 contributions</title></rect>
-<rect x="258" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-06: 0 contributions</title></rect>
-<rect x="286" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-07: 0 contributions</title></rect>
-<rect x="286" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-08: 0 contributions</title></rect>
-<rect x="286" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-09: 0 contributions</title></rect>
-<rect x="286" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-10: 0 contributions</title></rect>
-<rect x="286" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-11: 0 contributions</title></rect>
-<rect x="286" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-12: 0 contributions</title></rect>
-<rect x="286" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-13: 0 contributions</title></rect>
-<rect x="314" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-14: 0 contributions</title></rect>
-<rect x="314" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-15: 0 contributions</title></rect>
-<rect x="314" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-16: 0 contributions</title></rect>
-<rect x="314" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-17: 0 contributions</title></rect>
-<rect x="314" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-18: 0 contributions</title></rect>
-<rect x="314" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-19: 0 contributions</title></rect>
-<rect x="314" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-20: 0 contributions</title></rect>
-<rect x="342" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-21: 0 contributions</title></rect>
-<rect x="342" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-22: 0 contributions</title></rect>
-<rect x="342" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-23: 0 contributions</title></rect>
-<rect x="342" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-24: 0 contributions</title></rect>
-<rect x="342" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-25: 0 contributions</title></rect>
-<rect x="342" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-26: 0 contributions</title></rect>
-<rect x="342" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-27: 0 contributions</title></rect>
-<rect x="370" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-28: 0 contributions</title></rect>
-<rect x="370" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-29: 0 contributions</title></rect>
-<rect x="370" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-30: 0 contributions</title></rect>
-<rect x="370" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-01: 0 contributions</title></rect>
-<rect x="370" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-02: 0 contributions</title></rect>
-<rect x="370" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-03: 22 contributions</title></rect>
-<rect class="food" x="370" y="195" width="25" height="25" rx="3" fill="#38a357"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.43246073;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="370" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-04: 7 contributions</title></rect>
-<rect class="food" x="370" y="223" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.43979058;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="398" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-05: 7 contributions</title></rect>
-<rect class="food" x="398" y="55" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.49109948;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="398" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-06: 24 contributions</title></rect>
-<rect class="food" x="398" y="83" width="25" height="25" rx="3" fill="#38a357"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.48376963;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="398" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-07: 40 contributions</title></rect>
-<rect class="food" x="398" y="111" width="25" height="25" rx="3" fill="#167c3b"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.47643979;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="398" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-08: 20 contributions</title></rect>
-<rect class="food" x="398" y="139" width="25" height="25" rx="3" fill="#77bc75"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.46910995;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="398" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-09: 0 contributions</title></rect>
-<rect x="398" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-10: 5 contributions</title></rect>
-<rect class="food" x="398" y="195" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.45445026;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="398" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-11: 16 contributions</title></rect>
-<rect class="food" x="398" y="223" width="25" height="25" rx="3" fill="#77bc75"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.44712042;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="426" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-12: 0 contributions</title></rect>
-<rect x="426" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-13: 0 contributions</title></rect>
-<rect x="426" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-14: 0 contributions</title></rect>
-<rect x="426" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-15: 0 contributions</title></rect>
-<rect x="426" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-16: 0 contributions</title></rect>
-<rect x="426" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-17: 0 contributions</title></rect>
-<rect x="426" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-18: 0 contributions</title></rect>
-<rect x="454" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-19: 0 contributions</title></rect>
-<rect x="454" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-20: 0 contributions</title></rect>
-<rect x="454" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-21: 0 contributions</title></rect>
-<rect x="454" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-22: 0 contributions</title></rect>
-<rect x="454" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-23: 27 contributions</title></rect>
-<rect class="food" x="454" y="167" width="25" height="25" rx="3" fill="#38a357"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.56439791;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="454" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-24: 0 contributions</title></rect>
-<rect x="454" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-25: 0 contributions</title></rect>
-<rect x="538" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-08: 0 contributions</title></rect>
-<rect x="538" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-09: 0 contributions</title></rect>
-<rect x="538" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-10: 0 contributions</title></rect>
-<rect x="538" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-11: 0 contributions</title></rect>
-<rect x="538" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-12: 0 contributions</title></rect>
-<rect x="538" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-13: 13 contributions</title></rect>
-<rect class="food" x="538" y="195" width="25" height="25" rx="3" fill="#77bc75"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.65235602;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="538" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-14: 0 contributions</title></rect>
-<rect x="566" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-15: 0 contributions</title></rect>
-<rect x="566" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-16: 6 contributions</title></rect>
-<rect class="food" x="566" y="83" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.70366492;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="566" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-17: 5 contributions</title></rect>
-<rect class="food" x="566" y="111" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.69633508;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="566" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-18: 0 contributions</title></rect>
-<rect x="566" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-19: 0 contributions</title></rect>
-<rect x="566" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-20: 1 contributions</title></rect>
-<rect class="food" x="566" y="195" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.67434555;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="566" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-21: 0 contributions</title></rect>
-<rect x="594" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-22: 0 contributions</title></rect>
-<rect x="594" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-23: 0 contributions</title></rect>
-<rect x="594" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-24: 2 contributions</title></rect>
-<rect class="food" x="594" y="111" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.73298429;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="594" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-25: 0 contributions</title></rect>
-<rect x="594" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-26: 4 contributions</title></rect>
-<rect class="food" x="594" y="167" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.74764398;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="594" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-27: 0 contributions</title></rect>
-<rect x="594" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-28: 2 contributions</title></rect>
-<rect class="food" x="594" y="223" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.76230366;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="622" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-29: 0 contributions</title></rect>
-<rect x="622" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-30: 0 contributions</title></rect>
-<rect x="622" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-01: 1 contributions</title></rect>
-<rect class="food" x="622" y="111" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.79895288;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="622" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-02: 0 contributions</title></rect>
-<rect x="622" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-03: 1 contributions</title></rect>
-<rect class="food" x="622" y="167" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.78429319;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="622" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-04: 0 contributions</title></rect>
-<rect x="622" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-05: 0 contributions</title></rect>
-<rect x="650" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-06: 0 contributions</title></rect>
-<rect x="650" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-07: 0 contributions</title></rect>
-<rect x="650" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-08: 0 contributions</title></rect>
-<rect x="650" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-09: 0 contributions</title></rect>
-<rect x="650" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-10: 0 contributions</title></rect>
-<rect x="650" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-11: 0 contributions</title></rect>
-<rect x="650" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-12: 0 contributions</title></rect>
-<rect x="678" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-13: 0 contributions</title></rect>
-<rect x="678" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-14: 0 contributions</title></rect>
-<rect x="678" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-15: 0 contributions</title></rect>
-<rect x="678" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-16: 0 contributions</title></rect>
-<rect x="678" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-17: 0 contributions</title></rect>
-<rect x="678" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-18: 0 contributions</title></rect>
-<rect x="678" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-19: 0 contributions</title></rect>
-<rect x="706" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-20: 0 contributions</title></rect>
-<rect x="706" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-21: 0 contributions</title></rect>
-<rect x="706" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-22: 9 contributions</title></rect>
-<rect class="food" x="706" y="111" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.93821990;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="706" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-23: 19 contributions</title></rect>
-<rect class="food" x="706" y="139" width="25" height="25" rx="3" fill="#77bc75"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.94554974;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="706" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-24: 13 contributions</title></rect>
-<rect class="food" x="706" y="167" width="25" height="25" rx="3" fill="#77bc75"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.95287958;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="706" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-25: 9 contributions</title></rect>
-<rect class="food" x="706" y="195" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.96020942;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<rect x="706" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-26: 22 contributions</title></rect>
-<rect class="food" x="706" y="223" width="25" height="25" rx="3" fill="#38a357"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.96753927;1" calcMode="discrete" dur="61.6129s" repeatCount="indefinite"/></rect>
-<g class="animated-snake"><path class="snake-body" d="M 130.5,151.5 L 158.5,151.5 L 158.5,179.5 L 158.5,207.5 L 158.5,235.5 L 186.5,235.5 L 186.5,207.5 L 186.5,179.5 L 186.5,151.5 L 186.5,123.5 L 186.5,95.5 L 186.5,67.5 L 214.5,67.5 L 214.5,95.5 L 214.5,123.5 L 214.5,151.5 L 214.5,179.5 L 214.5,207.5 L 214.5,235.5 L 242.5,235.5 L 242.5,207.5 L 242.5,179.5 L 242.5,151.5 L 242.5,123.5 L 242.5,95.5 L 242.5,67.5 L 270.5,67.5 L 270.5,95.5 L 270.5,123.5 L 270.5,151.5 L 270.5,179.5 L 270.5,207.5 L 270.5,235.5 L 298.5,235.5 L 298.5,207.5 L 298.5,179.5 L 298.5,151.5 L 298.5,123.5 L 298.5,95.5 L 298.5,67.5 L 326.5,67.5 L 326.5,95.5 L 326.5,123.5 L 326.5,151.5 L 326.5,179.5 L 326.5,207.5 L 326.5,235.5 L 354.5,235.5 L 354.5,207.5 L 354.5,179.5 L 354.5,151.5 L 354.5,123.5 L 354.5,95.5 L 354.5,67.5 L 382.5,67.5 L 382.5,95.5 L 382.5,123.5 L 382.5,151.5 L 382.5,179.5 L 382.5,207.5 L 382.5,235.5 L 410.5,235.5 L 410.5,207.5 L 410.5,179.5 L 410.5,151.5 L 410.5,123.5 L 410.5,95.5 L 410.5,67.5 L 438.5,67.5 L 438.5,95.5 L 438.5,123.5 L 438.5,151.5 L 438.5,179.5 L 438.5,207.5 L 438.5,235.5 L 466.5,235.5 L 466.5,207.5 L 466.5,179.5 L 466.5,151.5 L 466.5,123.5 L 466.5,95.5 L 466.5,67.5 L 550.5,67.5 L 550.5,95.5 L 550.5,123.5 L 550.5,151.5 L 550.5,179.5 L 550.5,207.5 L 550.5,235.5 L 578.5,235.5 L 578.5,207.5 L 578.5,179.5 L 578.5,151.5 L 578.5,123.5 L 578.5,95.5 L 578.5,67.5 L 606.5,67.5 L 606.5,95.5 L 606.5,123.5 L 606.5,151.5 L 606.5,179.5 L 606.5,207.5 L 606.5,235.5 L 634.5,235.5 L 634.5,207.5 L 634.5,179.5 L 634.5,151.5 L 634.5,123.5 L 634.5,95.5 L 634.5,67.5 L 662.5,67.5 L 662.5,95.5 L 662.5,123.5 L 662.5,151.5 L 662.5,179.5 L 662.5,207.5 L 662.5,235.5 L 690.5,235.5 L 690.5,207.5 L 690.5,179.5 L 690.5,151.5 L 690.5,123.5 L 690.5,95.5 L 690.5,67.5 L 718.5,67.5 L 718.5,95.5 L 718.5,123.5 L 718.5,151.5 L 718.5,179.5 L 718.5,207.5 L 718.5,235.5" fill="none" stroke="#ad50ff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0 3724.0000"><animate attributeName="stroke-dasharray" values="0.0000 3724.0000;28.0000 3724.0000;53.2000 3724.0000;65.8000 3724.0000;65.8000 3724.0000;65.8000 3724.0000;78.4000 3724.0000;91.0000 3724.0000;103.6000 3724.0000;116.2000 3724.0000;116.2000 3724.0000;116.2000 3724.0000;116.2000 3724.0000;128.8000 3724.0000;141.4000 3724.0000;141.4000 3724.0000;141.4000 3724.0000;141.4000 3724.0000;141.4000 3724.0000;141.4000 3724.0000;141.4000 3724.0000;141.4000 3724.0000;141.4000 3724.0000;141.4000 3724.0000;141.4000 3724.0000;141.4000 3724.0000;154.0000 3724.0000;154.0000 3724.0000;154.0000 3724.0000;166.6000 3724.0000;166.6000 3724.0000;166.6000 3724.0000;166.6000 3724.0000;166.6000 3724.0000;166.6000 3724.0000;166.6000 3724.0000;166.6000 3724.0000;166.6000 3724.0000;166.6000 3724.0000;166.6000 3724.0000;166.6000 3724.0000;166.6000 3724.0000;166.6000 3724.0000;166.6000 3724.0000;166.6000 3724.0000;166.6000 3724.0000;166.6000 3724.0000;166.6000 3724.0000;166.6000 3724.0000;166.6000 3724.0000;166.6000 3724.0000;166.6000 3724.0000;166.6000 3724.0000;166.6000 3724.0000;166.6000 3724.0000;166.6000 3724.0000;166.6000 3724.0000;166.6000 3724.0000;166.6000 3724.0000;179.2000 3724.0000;191.8000 3724.0000;204.4000 3724.0000;217.0000 3724.0000;217.0000 3724.0000;229.6000 3724.0000;242.2000 3724.0000;254.8000 3724.0000;267.4000 3724.0000;267.4000 3724.0000;267.4000 3724.0000;267.4000 3724.0000;267.4000 3724.0000;267.4000 3724.0000;267.4000 3724.0000;267.4000 3724.0000;267.4000 3724.0000;267.4000 3724.0000;280.0000 3724.0000;280.0000 3724.0000;280.0000 3724.0000;280.0000 3724.0000;280.0000 3724.0000;280.0000 3724.0000;280.0000 3724.0000;280.0000 3724.0000;280.0000 3724.0000;280.0000 3724.0000;292.6000 3724.0000;292.6000 3724.0000;292.6000 3724.0000;305.2000 3724.0000;305.2000 3724.0000;305.2000 3724.0000;317.8000 3724.0000;330.4000 3724.0000;330.4000 3724.0000;330.4000 3724.0000;330.4000 3724.0000;343.0000 3724.0000;343.0000 3724.0000;355.6000 3724.0000;355.6000 3724.0000;368.2000 3724.0000;368.2000 3724.0000;368.2000 3724.0000;380.8000 3724.0000;380.8000 3724.0000;393.4000 3724.0000;393.4000 3724.0000;393.4000 3724.0000;393.4000 3724.0000;393.4000 3724.0000;393.4000 3724.0000;393.4000 3724.0000;393.4000 3724.0000;393.4000 3724.0000;393.4000 3724.0000;393.4000 3724.0000;393.4000 3724.0000;393.4000 3724.0000;393.4000 3724.0000;393.4000 3724.0000;393.4000 3724.0000;393.4000 3724.0000;393.4000 3724.0000;393.4000 3724.0000;406.0000 3724.0000;418.6000 3724.0000;431.2000 3724.0000;443.8000 3724.0000;456.4000 3724.0000;456.4000 3724.0000" keyTimes="0.00000000;0.00732984;0.01465969;0.02198953;0.02931937;0.03664921;0.04397906;0.05130890;0.05863874;0.06596859;0.07329843;0.08062827;0.08795812;0.09528796;0.10261780;0.10994764;0.11727749;0.12460733;0.13193717;0.13926702;0.14659686;0.15392670;0.16125654;0.16858639;0.17591623;0.18324607;0.19057592;0.19790576;0.20523560;0.21256545;0.21989529;0.22722513;0.23455497;0.24188482;0.24921466;0.25654450;0.26387435;0.27120419;0.27853403;0.28586387;0.29319372;0.30052356;0.30785340;0.31518325;0.32251309;0.32984293;0.33717277;0.34450262;0.35183246;0.35916230;0.36649215;0.37382199;0.38115183;0.38848168;0.39581152;0.40314136;0.41047120;0.41780105;0.42513089;0.43246073;0.43979058;0.44712042;0.45445026;0.46178010;0.46910995;0.47643979;0.48376963;0.49109948;0.49842932;0.50575916;0.51308901;0.52041885;0.52774869;0.53507853;0.54240838;0.54973822;0.55706806;0.56439791;0.57172775;0.57905759;0.58638743;0.59371728;0.61570681;0.62303665;0.63036649;0.63769634;0.64502618;0.65235602;0.65968586;0.66701571;0.67434555;0.68167539;0.68900524;0.69633508;0.70366492;0.71099476;0.71832461;0.72565445;0.73298429;0.74031414;0.74764398;0.75497382;0.76230366;0.76963351;0.77696335;0.78429319;0.79162304;0.79895288;0.80628272;0.81361257;0.82094241;0.82827225;0.83560209;0.84293194;0.85026178;0.85759162;0.86492147;0.87225131;0.87958115;0.88691099;0.89424084;0.90157068;0.90890052;0.91623037;0.92356021;0.93089005;0.93821990;0.94554974;0.95287958;0.96020942;0.96753927;1.00000000" dur="61.6129s" repeatCount="indefinite"/><animate attributeName="stroke-dashoffset" values="0.0000;0.0000;-2.8000;-18.2000;-46.2000;-74.2000;-89.6000;-105.0000;-120.4000;-135.8000;-163.8000;-191.8000;-219.8000;-235.2000;-250.6000;-278.6000;-306.6000;-334.6000;-362.6000;-390.6000;-418.6000;-446.6000;-474.6000;-502.6000;-530.6000;-558.6000;-574.0000;-602.0000;-630.0000;-645.4000;-673.4000;-701.4000;-729.4000;-757.4000;-785.4000;-813.4000;-841.4000;-869.4000;-897.4000;-925.4000;-953.4000;-981.4000;-1009.4000;-1037.4000;-1065.4000;-1093.4000;-1121.4000;-1149.4000;-1177.4000;-1205.4000;-1233.4000;-1261.4000;-1289.4000;-1317.4000;-1345.4000;-1373.4000;-1401.4000;-1429.4000;-1457.4000;-1472.8000;-1488.2000;-1503.6000;-1519.0000;-1547.0000;-1562.4000;-1577.8000;-1593.2000;-1608.6000;-1636.6000;-1664.6000;-1692.6000;-1720.6000;-1748.6000;-1776.6000;-1804.6000;-1832.6000;-1860.6000;-1876.0000;-1904.0000;-1932.0000;-1960.0000;-1988.0000;-2072.0000;-2100.0000;-2128.0000;-2156.0000;-2184.0000;-2199.4000;-2227.4000;-2255.4000;-2270.8000;-2298.8000;-2326.8000;-2342.2000;-2357.6000;-2385.6000;-2413.6000;-2441.6000;-2457.0000;-2485.0000;-2500.4000;-2528.4000;-2543.8000;-2571.8000;-2599.8000;-2615.2000;-2643.2000;-2658.6000;-2686.6000;-2714.6000;-2742.6000;-2770.6000;-2798.6000;-2826.6000;-2854.6000;-2882.6000;-2910.6000;-2938.6000;-2966.6000;-2994.6000;-3022.6000;-3050.6000;-3078.6000;-3106.6000;-3134.6000;-3162.6000;-3178.0000;-3193.4000;-3208.8000;-3224.2000;-3239.6000;-3239.6000" keyTimes="0.00000000;0.00732984;0.01465969;0.02198953;0.02931937;0.03664921;0.04397906;0.05130890;0.05863874;0.06596859;0.07329843;0.08062827;0.08795812;0.09528796;0.10261780;0.10994764;0.11727749;0.12460733;0.13193717;0.13926702;0.14659686;0.15392670;0.16125654;0.16858639;0.17591623;0.18324607;0.19057592;0.19790576;0.20523560;0.21256545;0.21989529;0.22722513;0.23455497;0.24188482;0.24921466;0.25654450;0.26387435;0.27120419;0.27853403;0.28586387;0.29319372;0.30052356;0.30785340;0.31518325;0.32251309;0.32984293;0.33717277;0.34450262;0.35183246;0.35916230;0.36649215;0.37382199;0.38115183;0.38848168;0.39581152;0.40314136;0.41047120;0.41780105;0.42513089;0.43246073;0.43979058;0.44712042;0.45445026;0.46178010;0.46910995;0.47643979;0.48376963;0.49109948;0.49842932;0.50575916;0.51308901;0.52041885;0.52774869;0.53507853;0.54240838;0.54973822;0.55706806;0.56439791;0.57172775;0.57905759;0.58638743;0.59371728;0.61570681;0.62303665;0.63036649;0.63769634;0.64502618;0.65235602;0.65968586;0.66701571;0.67434555;0.68167539;0.68900524;0.69633508;0.70366492;0.71099476;0.71832461;0.72565445;0.73298429;0.74031414;0.74764398;0.75497382;0.76230366;0.76963351;0.77696335;0.78429319;0.79162304;0.79895288;0.80628272;0.81361257;0.82094241;0.82827225;0.83560209;0.84293194;0.85026178;0.85759162;0.86492147;0.87225131;0.87958115;0.88691099;0.89424084;0.90157068;0.90890052;0.91623037;0.92356021;0.93089005;0.93821990;0.94554974;0.95287958;0.96020942;0.96753927;1.00000000" dur="61.6129s" repeatCount="indefinite"/></path>
-<g><circle r="6" fill="#dba3ff"/><circle cx="2" cy="-2" r="1.2" fill="#210d36"/><circle cx="2" cy="2" r="1.2" fill="#210d36"/><animateMotion path="M 130.5,151.5 L 158.5,151.5 L 158.5,179.5 L 158.5,207.5 L 158.5,235.5 L 186.5,235.5 L 186.5,207.5 L 186.5,179.5 L 186.5,151.5 L 186.5,123.5 L 186.5,95.5 L 186.5,67.5 L 214.5,67.5 L 214.5,95.5 L 214.5,123.5 L 214.5,151.5 L 214.5,179.5 L 214.5,207.5 L 214.5,235.5 L 242.5,235.5 L 242.5,207.5 L 242.5,179.5 L 242.5,151.5 L 242.5,123.5 L 242.5,95.5 L 242.5,67.5 L 270.5,67.5 L 270.5,95.5 L 270.5,123.5 L 270.5,151.5 L 270.5,179.5 L 270.5,207.5 L 270.5,235.5 L 298.5,235.5 L 298.5,207.5 L 298.5,179.5 L 298.5,151.5 L 298.5,123.5 L 298.5,95.5 L 298.5,67.5 L 326.5,67.5 L 326.5,95.5 L 326.5,123.5 L 326.5,151.5 L 326.5,179.5 L 326.5,207.5 L 326.5,235.5 L 354.5,235.5 L 354.5,207.5 L 354.5,179.5 L 354.5,151.5 L 354.5,123.5 L 354.5,95.5 L 354.5,67.5 L 382.5,67.5 L 382.5,95.5 L 382.5,123.5 L 382.5,151.5 L 382.5,179.5 L 382.5,207.5 L 382.5,235.5 L 410.5,235.5 L 410.5,207.5 L 410.5,179.5 L 410.5,151.5 L 410.5,123.5 L 410.5,95.5 L 410.5,67.5 L 438.5,67.5 L 438.5,95.5 L 438.5,123.5 L 438.5,151.5 L 438.5,179.5 L 438.5,207.5 L 438.5,235.5 L 466.5,235.5 L 466.5,207.5 L 466.5,179.5 L 466.5,151.5 L 466.5,123.5 L 466.5,95.5 L 466.5,67.5 L 550.5,67.5 L 550.5,95.5 L 550.5,123.5 L 550.5,151.5 L 550.5,179.5 L 550.5,207.5 L 550.5,235.5 L 578.5,235.5 L 578.5,207.5 L 578.5,179.5 L 578.5,151.5 L 578.5,123.5 L 578.5,95.5 L 578.5,67.5 L 606.5,67.5 L 606.5,95.5 L 606.5,123.5 L 606.5,151.5 L 606.5,179.5 L 606.5,207.5 L 606.5,235.5 L 634.5,235.5 L 634.5,207.5 L 634.5,179.5 L 634.5,151.5 L 634.5,123.5 L 634.5,95.5 L 634.5,67.5 L 662.5,67.5 L 662.5,95.5 L 662.5,123.5 L 662.5,151.5 L 662.5,179.5 L 662.5,207.5 L 662.5,235.5 L 690.5,235.5 L 690.5,207.5 L 690.5,179.5 L 690.5,151.5 L 690.5,123.5 L 690.5,95.5 L 690.5,67.5 L 718.5,67.5 L 718.5,95.5 L 718.5,123.5 L 718.5,151.5 L 718.5,179.5 L 718.5,207.5 L 718.5,235.5" keyPoints="0.00000000;0.00757576;0.01515152;0.02272727;0.03030303;0.03787879;0.04545455;0.05303030;0.06060606;0.06818182;0.07575758;0.08333333;0.09090909;0.09848485;0.10606061;0.11363636;0.12121212;0.12878788;0.13636364;0.14393939;0.15151515;0.15909091;0.16666667;0.17424242;0.18181818;0.18939394;0.19696970;0.20454545;0.21212121;0.21969697;0.22727273;0.23484848;0.24242424;0.25000000;0.25757576;0.26515152;0.27272727;0.28030303;0.28787879;0.29545455;0.30303030;0.31060606;0.31818182;0.32575758;0.33333333;0.34090909;0.34848485;0.35606061;0.36363636;0.37121212;0.37878788;0.38636364;0.39393939;0.40151515;0.40909091;0.41666667;0.42424242;0.43181818;0.43939394;0.44696970;0.45454545;0.46212121;0.46969697;0.47727273;0.48484848;0.49242424;0.50000000;0.50757576;0.51515152;0.52272727;0.53030303;0.53787879;0.54545455;0.55303030;0.56060606;0.56818182;0.57575758;0.58333333;0.59090909;0.59848485;0.60606061;0.61363636;0.63636364;0.64393939;0.65151515;0.65909091;0.66666667;0.67424242;0.68181818;0.68939394;0.69696970;0.70454545;0.71212121;0.71969697;0.72727273;0.73484848;0.74242424;0.75000000;0.75757576;0.76515152;0.77272727;0.78030303;0.78787879;0.79545455;0.80303030;0.81060606;0.81818182;0.82575758;0.83333333;0.84090909;0.84848485;0.85606061;0.86363636;0.87121212;0.87878788;0.88636364;0.89393939;0.90151515;0.90909091;0.91666667;0.92424242;0.93181818;0.93939394;0.94696970;0.95454545;0.96212121;0.96969697;0.97727273;0.98484848;0.99242424;1.00000000;1.00000000" keyTimes="0.00000000;0.00732984;0.01465969;0.02198953;0.02931937;0.03664921;0.04397906;0.05130890;0.05863874;0.06596859;0.07329843;0.08062827;0.08795812;0.09528796;0.10261780;0.10994764;0.11727749;0.12460733;0.13193717;0.13926702;0.14659686;0.15392670;0.16125654;0.16858639;0.17591623;0.18324607;0.19057592;0.19790576;0.20523560;0.21256545;0.21989529;0.22722513;0.23455497;0.24188482;0.24921466;0.25654450;0.26387435;0.27120419;0.27853403;0.28586387;0.29319372;0.30052356;0.30785340;0.31518325;0.32251309;0.32984293;0.33717277;0.34450262;0.35183246;0.35916230;0.36649215;0.37382199;0.38115183;0.38848168;0.39581152;0.40314136;0.41047120;0.41780105;0.42513089;0.43246073;0.43979058;0.44712042;0.45445026;0.46178010;0.46910995;0.47643979;0.48376963;0.49109948;0.49842932;0.50575916;0.51308901;0.52041885;0.52774869;0.53507853;0.54240838;0.54973822;0.55706806;0.56439791;0.57172775;0.57905759;0.58638743;0.59371728;0.61570681;0.62303665;0.63036649;0.63769634;0.64502618;0.65235602;0.65968586;0.66701571;0.67434555;0.68167539;0.68900524;0.69633508;0.70366492;0.71099476;0.71832461;0.72565445;0.73298429;0.74031414;0.74764398;0.75497382;0.76230366;0.76963351;0.77696335;0.78429319;0.79162304;0.79895288;0.80628272;0.81361257;0.82094241;0.82827225;0.83560209;0.84293194;0.85026178;0.85759162;0.86492147;0.87225131;0.87958115;0.88691099;0.89424084;0.90157068;0.90890052;0.91623037;0.92356021;0.93089005;0.93821990;0.94554974;0.95287958;0.96020942;0.96753927;1.00000000" calcMode="linear" rotate="auto" dur="61.6129s" repeatCount="indefinite"/></g></g>
+<rect x="132" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-06: 9 contributions</title></rect>
+<rect class="food" x="132" y="139" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.00701699;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="132" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-07: 19 contributions</title></rect>
+<rect class="food" x="132" y="167" width="25" height="25" rx="3" fill="#77bc75"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.01403397;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="132" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-08: 10 contributions</title></rect>
+<rect class="food" x="132" y="195" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.02105096;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="132" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-09: 0 contributions</title></rect>
+<rect x="160" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-10: 0 contributions</title></rect>
+<rect x="160" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-11: 0 contributions</title></rect>
+<rect x="160" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-12: 15 contributions</title></rect>
+<rect class="food" x="160" y="111" width="25" height="25" rx="3" fill="#77bc75"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.06315287;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="160" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-13: 11 contributions</title></rect>
+<rect class="food" x="160" y="139" width="25" height="25" rx="3" fill="#77bc75"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.05613589;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="160" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-14: 16 contributions</title></rect>
+<rect class="food" x="160" y="167" width="25" height="25" rx="3" fill="#77bc75"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.04911890;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="160" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-15: 2 contributions</title></rect>
+<rect class="food" x="160" y="195" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.04210191;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="160" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-16: 0 contributions</title></rect>
+<rect x="188" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-17: 0 contributions</title></rect>
+<rect x="188" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-18: 13 contributions</title></rect>
+<rect class="food" x="188" y="83" width="25" height="25" rx="3" fill="#77bc75"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.09122081;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="188" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-19: 2 contributions</title></rect>
+<rect class="food" x="188" y="111" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.09823780;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="188" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-20: 0 contributions</title></rect>
+<rect x="188" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-21: 0 contributions</title></rect>
+<rect x="188" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-22: 0 contributions</title></rect>
+<rect x="188" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-23: 0 contributions</title></rect>
+<rect x="216" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-24: 0 contributions</title></rect>
+<rect x="216" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-25: 0 contributions</title></rect>
+<rect x="216" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-26: 0 contributions</title></rect>
+<rect x="216" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-27: 0 contributions</title></rect>
+<rect x="216" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-28: 0 contributions</title></rect>
+<rect x="216" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-29: 0 contributions</title></rect>
+<rect x="216" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-30: 0 contributions</title></rect>
+<rect x="244" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-08-31: 14 contributions</title></rect>
+<rect class="food" x="244" y="55" width="25" height="25" rx="3" fill="#77bc75"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.18244163;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="244" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-01: 0 contributions</title></rect>
+<rect x="244" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-02: 0 contributions</title></rect>
+<rect x="244" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-03: 24 contributions</title></rect>
+<rect class="food" x="244" y="139" width="25" height="25" rx="3" fill="#38a357"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.20349259;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="244" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-04: 0 contributions</title></rect>
+<rect x="244" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-05: 0 contributions</title></rect>
+<rect x="244" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-06: 0 contributions</title></rect>
+<rect x="272" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-07: 0 contributions</title></rect>
+<rect x="272" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-08: 0 contributions</title></rect>
+<rect x="272" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-09: 0 contributions</title></rect>
+<rect x="272" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-10: 0 contributions</title></rect>
+<rect x="272" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-11: 0 contributions</title></rect>
+<rect x="272" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-12: 0 contributions</title></rect>
+<rect x="272" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-13: 0 contributions</title></rect>
+<rect x="300" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-14: 0 contributions</title></rect>
+<rect x="300" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-15: 0 contributions</title></rect>
+<rect x="300" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-16: 0 contributions</title></rect>
+<rect x="300" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-17: 0 contributions</title></rect>
+<rect x="300" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-18: 0 contributions</title></rect>
+<rect x="300" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-19: 0 contributions</title></rect>
+<rect x="300" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-20: 0 contributions</title></rect>
+<rect x="328" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-21: 0 contributions</title></rect>
+<rect x="328" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-22: 0 contributions</title></rect>
+<rect x="328" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-23: 0 contributions</title></rect>
+<rect x="328" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-24: 0 contributions</title></rect>
+<rect x="328" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-25: 0 contributions</title></rect>
+<rect x="328" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-26: 0 contributions</title></rect>
+<rect x="328" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-27: 0 contributions</title></rect>
+<rect x="356" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-28: 0 contributions</title></rect>
+<rect x="356" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-29: 0 contributions</title></rect>
+<rect x="356" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-09-30: 0 contributions</title></rect>
+<rect x="356" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-01: 0 contributions</title></rect>
+<rect x="356" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-02: 0 contributions</title></rect>
+<rect x="356" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-03: 22 contributions</title></rect>
+<rect class="food" x="356" y="195" width="25" height="25" rx="3" fill="#38a357"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.41400216;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="356" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-04: 7 contributions</title></rect>
+<rect class="food" x="356" y="223" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.42101915;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="384" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-05: 7 contributions</title></rect>
+<rect class="food" x="384" y="55" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.47013805;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="384" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-06: 24 contributions</title></rect>
+<rect class="food" x="384" y="83" width="25" height="25" rx="3" fill="#38a357"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.46312106;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="384" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-07: 40 contributions</title></rect>
+<rect class="food" x="384" y="111" width="25" height="25" rx="3" fill="#167c3b"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.45610407;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="384" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-08: 20 contributions</title></rect>
+<rect class="food" x="384" y="139" width="25" height="25" rx="3" fill="#77bc75"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.44908709;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="384" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-09: 0 contributions</title></rect>
+<rect x="384" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-10: 5 contributions</title></rect>
+<rect class="food" x="384" y="195" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.43505312;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="384" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-11: 16 contributions</title></rect>
+<rect class="food" x="384" y="223" width="25" height="25" rx="3" fill="#77bc75"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.42803613;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="412" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-12: 0 contributions</title></rect>
+<rect x="412" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-13: 0 contributions</title></rect>
+<rect x="412" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-14: 0 contributions</title></rect>
+<rect x="412" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-15: 0 contributions</title></rect>
+<rect x="412" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-16: 0 contributions</title></rect>
+<rect x="412" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-17: 0 contributions</title></rect>
+<rect x="412" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-18: 0 contributions</title></rect>
+<rect x="440" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-19: 0 contributions</title></rect>
+<rect x="440" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-20: 0 contributions</title></rect>
+<rect x="440" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-21: 0 contributions</title></rect>
+<rect x="440" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-22: 0 contributions</title></rect>
+<rect x="440" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-23: 27 contributions</title></rect>
+<rect class="food" x="440" y="167" width="25" height="25" rx="3" fill="#38a357"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.54030790;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="440" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-24: 0 contributions</title></rect>
+<rect x="440" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2025-10-25: 0 contributions</title></rect>
+<rect x="524" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-08: 0 contributions</title></rect>
+<rect x="524" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-09: 0 contributions</title></rect>
+<rect x="524" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-10: 0 contributions</title></rect>
+<rect x="524" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-11: 0 contributions</title></rect>
+<rect x="524" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-12: 0 contributions</title></rect>
+<rect x="524" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-13: 13 contributions</title></rect>
+<rect class="food" x="524" y="195" width="25" height="25" rx="3" fill="#77bc75"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.62451173;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="524" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-14: 0 contributions</title></rect>
+<rect x="552" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-15: 0 contributions</title></rect>
+<rect x="552" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-16: 6 contributions</title></rect>
+<rect class="food" x="552" y="83" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.67363063;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="552" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-17: 5 contributions</title></rect>
+<rect class="food" x="552" y="111" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.66661365;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="552" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-18: 0 contributions</title></rect>
+<rect x="552" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-19: 0 contributions</title></rect>
+<rect x="552" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-20: 1 contributions</title></rect>
+<rect class="food" x="552" y="195" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.64556269;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="552" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-21: 0 contributions</title></rect>
+<rect x="580" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-22: 0 contributions</title></rect>
+<rect x="580" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-23: 0 contributions</title></rect>
+<rect x="580" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-24: 2 contributions</title></rect>
+<rect class="food" x="580" y="111" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.70169858;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="580" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-25: 0 contributions</title></rect>
+<rect x="580" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-26: 4 contributions</title></rect>
+<rect class="food" x="580" y="167" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.71573255;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="580" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-27: 0 contributions</title></rect>
+<rect x="580" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-28: 2 contributions</title></rect>
+<rect class="food" x="580" y="223" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.72976652;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="608" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-29: 0 contributions</title></rect>
+<rect x="608" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-11-30: 0 contributions</title></rect>
+<rect x="608" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-01: 1 contributions</title></rect>
+<rect class="food" x="608" y="111" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.76485145;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="608" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-02: 0 contributions</title></rect>
+<rect x="608" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-03: 1 contributions</title></rect>
+<rect class="food" x="608" y="167" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.75081748;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="608" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-04: 0 contributions</title></rect>
+<rect x="608" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-05: 0 contributions</title></rect>
+<rect x="636" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-06: 0 contributions</title></rect>
+<rect x="636" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-07: 0 contributions</title></rect>
+<rect x="636" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-08: 0 contributions</title></rect>
+<rect x="636" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-09: 0 contributions</title></rect>
+<rect x="636" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-10: 0 contributions</title></rect>
+<rect x="636" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-11: 0 contributions</title></rect>
+<rect x="636" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-12: 0 contributions</title></rect>
+<rect x="664" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-13: 0 contributions</title></rect>
+<rect x="664" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-14: 0 contributions</title></rect>
+<rect x="664" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-15: 0 contributions</title></rect>
+<rect x="664" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-16: 0 contributions</title></rect>
+<rect x="664" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-17: 0 contributions</title></rect>
+<rect x="664" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-18: 0 contributions</title></rect>
+<rect x="664" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-19: 0 contributions</title></rect>
+<rect x="692" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-20: 0 contributions</title></rect>
+<rect x="692" y="83" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-21: 0 contributions</title></rect>
+<rect x="692" y="111" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-22: 9 contributions</title></rect>
+<rect class="food" x="692" y="111" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.89817418;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="692" y="139" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-23: 19 contributions</title></rect>
+<rect class="food" x="692" y="139" width="25" height="25" rx="3" fill="#77bc75"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.90519116;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="692" y="167" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-24: 13 contributions</title></rect>
+<rect class="food" x="692" y="167" width="25" height="25" rx="3" fill="#77bc75"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.91220815;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="692" y="195" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-25: 9 contributions</title></rect>
+<rect class="food" x="692" y="195" width="25" height="25" rx="3" fill="#a9dba9"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.91922513;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="692" y="223" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-26: 23 contributions</title></rect>
+<rect class="food" x="692" y="223" width="25" height="25" rx="3" fill="#38a357"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.92624212;1" calcMode="discrete" dur="64.3600s" repeatCount="indefinite"/></rect>
+<rect x="720" y="55" width="25" height="25" rx="3" fill="#dce9e8"><title>2026-12-27: 0 contributions</title></rect>
+<g class="animated-snake"><path class="snake-body" d="M 116.5,151.5 L 144.5,151.5 L 144.5,179.5 L 144.5,207.5 L 144.5,235.5 L 172.5,235.5 L 172.5,207.5 L 172.5,179.5 L 172.5,151.5 L 172.5,123.5 L 172.5,95.5 L 172.5,67.5 L 200.5,67.5 L 200.5,95.5 L 200.5,123.5 L 200.5,151.5 L 200.5,179.5 L 200.5,207.5 L 200.5,235.5 L 228.5,235.5 L 228.5,207.5 L 228.5,179.5 L 228.5,151.5 L 228.5,123.5 L 228.5,95.5 L 228.5,67.5 L 256.5,67.5 L 256.5,95.5 L 256.5,123.5 L 256.5,151.5 L 256.5,179.5 L 256.5,207.5 L 256.5,235.5 L 284.5,235.5 L 284.5,207.5 L 284.5,179.5 L 284.5,151.5 L 284.5,123.5 L 284.5,95.5 L 284.5,67.5 L 312.5,67.5 L 312.5,95.5 L 312.5,123.5 L 312.5,151.5 L 312.5,179.5 L 312.5,207.5 L 312.5,235.5 L 340.5,235.5 L 340.5,207.5 L 340.5,179.5 L 340.5,151.5 L 340.5,123.5 L 340.5,95.5 L 340.5,67.5 L 368.5,67.5 L 368.5,95.5 L 368.5,123.5 L 368.5,151.5 L 368.5,179.5 L 368.5,207.5 L 368.5,235.5 L 396.5,235.5 L 396.5,207.5 L 396.5,179.5 L 396.5,151.5 L 396.5,123.5 L 396.5,95.5 L 396.5,67.5 L 424.5,67.5 L 424.5,95.5 L 424.5,123.5 L 424.5,151.5 L 424.5,179.5 L 424.5,207.5 L 424.5,235.5 L 452.5,235.5 L 452.5,207.5 L 452.5,179.5 L 452.5,151.5 L 452.5,123.5 L 452.5,95.5 L 452.5,67.5 L 536.5,67.5 L 536.5,95.5 L 536.5,123.5 L 536.5,151.5 L 536.5,179.5 L 536.5,207.5 L 536.5,235.5 L 564.5,235.5 L 564.5,207.5 L 564.5,179.5 L 564.5,151.5 L 564.5,123.5 L 564.5,95.5 L 564.5,67.5 L 592.5,67.5 L 592.5,95.5 L 592.5,123.5 L 592.5,151.5 L 592.5,179.5 L 592.5,207.5 L 592.5,235.5 L 620.5,235.5 L 620.5,207.5 L 620.5,179.5 L 620.5,151.5 L 620.5,123.5 L 620.5,95.5 L 620.5,67.5 L 648.5,67.5 L 648.5,95.5 L 648.5,123.5 L 648.5,151.5 L 648.5,179.5 L 648.5,207.5 L 648.5,235.5 L 676.5,235.5 L 676.5,207.5 L 676.5,179.5 L 676.5,151.5 L 676.5,123.5 L 676.5,95.5 L 676.5,67.5 L 704.5,67.5 L 704.5,95.5 L 704.5,123.5 L 704.5,151.5 L 704.5,179.5 L 704.5,207.5 L 704.5,235.5 L 732.5,67.5" fill="none" stroke="#ad50ff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0 3894.3174"><animate attributeName="stroke-dasharray" values="0.0000 3894.3174;28.0000 3894.3174;53.2000 3894.3174;65.8000 3894.3174;65.8000 3894.3174;65.8000 3894.3174;78.4000 3894.3174;91.0000 3894.3174;103.6000 3894.3174;116.2000 3894.3174;116.2000 3894.3174;116.2000 3894.3174;116.2000 3894.3174;128.8000 3894.3174;141.4000 3894.3174;141.4000 3894.3174;141.4000 3894.3174;141.4000 3894.3174;141.4000 3894.3174;141.4000 3894.3174;141.4000 3894.3174;141.4000 3894.3174;141.4000 3894.3174;141.4000 3894.3174;141.4000 3894.3174;141.4000 3894.3174;154.0000 3894.3174;154.0000 3894.3174;154.0000 3894.3174;166.6000 3894.3174;166.6000 3894.3174;166.6000 3894.3174;166.6000 3894.3174;166.6000 3894.3174;166.6000 3894.3174;166.6000 3894.3174;166.6000 3894.3174;166.6000 3894.3174;166.6000 3894.3174;166.6000 3894.3174;166.6000 3894.3174;166.6000 3894.3174;166.6000 3894.3174;166.6000 3894.3174;166.6000 3894.3174;166.6000 3894.3174;166.6000 3894.3174;166.6000 3894.3174;166.6000 3894.3174;166.6000 3894.3174;166.6000 3894.3174;166.6000 3894.3174;166.6000 3894.3174;166.6000 3894.3174;166.6000 3894.3174;166.6000 3894.3174;166.6000 3894.3174;166.6000 3894.3174;166.6000 3894.3174;179.2000 3894.3174;191.8000 3894.3174;204.4000 3894.3174;217.0000 3894.3174;217.0000 3894.3174;229.6000 3894.3174;242.2000 3894.3174;254.8000 3894.3174;267.4000 3894.3174;267.4000 3894.3174;267.4000 3894.3174;267.4000 3894.3174;267.4000 3894.3174;267.4000 3894.3174;267.4000 3894.3174;267.4000 3894.3174;267.4000 3894.3174;267.4000 3894.3174;280.0000 3894.3174;280.0000 3894.3174;280.0000 3894.3174;280.0000 3894.3174;280.0000 3894.3174;280.0000 3894.3174;280.0000 3894.3174;280.0000 3894.3174;280.0000 3894.3174;280.0000 3894.3174;292.6000 3894.3174;292.6000 3894.3174;292.6000 3894.3174;305.2000 3894.3174;305.2000 3894.3174;305.2000 3894.3174;317.8000 3894.3174;330.4000 3894.3174;330.4000 3894.3174;330.4000 3894.3174;330.4000 3894.3174;343.0000 3894.3174;343.0000 3894.3174;355.6000 3894.3174;355.6000 3894.3174;368.2000 3894.3174;368.2000 3894.3174;368.2000 3894.3174;380.8000 3894.3174;380.8000 3894.3174;393.4000 3894.3174;393.4000 3894.3174;393.4000 3894.3174;393.4000 3894.3174;393.4000 3894.3174;393.4000 3894.3174;393.4000 3894.3174;393.4000 3894.3174;393.4000 3894.3174;393.4000 3894.3174;393.4000 3894.3174;393.4000 3894.3174;393.4000 3894.3174;393.4000 3894.3174;393.4000 3894.3174;393.4000 3894.3174;393.4000 3894.3174;393.4000 3894.3174;393.4000 3894.3174;406.0000 3894.3174;418.6000 3894.3174;431.2000 3894.3174;443.8000 3894.3174;456.4000 3894.3174;456.4000 3894.3174;456.4000 3894.3174" keyTimes="0.00000000;0.00701699;0.01403397;0.02105096;0.02806794;0.03508493;0.04210191;0.04911890;0.05613589;0.06315287;0.07016986;0.07718684;0.08420383;0.09122081;0.09823780;0.10525479;0.11227177;0.11928876;0.12630574;0.13332273;0.14033972;0.14735670;0.15437369;0.16139067;0.16840766;0.17542464;0.18244163;0.18945862;0.19647560;0.20349259;0.21050957;0.21752656;0.22454354;0.23156053;0.23857752;0.24559450;0.25261149;0.25962847;0.26664546;0.27366244;0.28067943;0.28769642;0.29471340;0.30173039;0.30874737;0.31576436;0.32278134;0.32979833;0.33681532;0.34383230;0.35084929;0.35786627;0.36488326;0.37190024;0.37891723;0.38593422;0.39295120;0.39996819;0.40698517;0.41400216;0.42101915;0.42803613;0.43505312;0.44207010;0.44908709;0.45610407;0.46312106;0.47013805;0.47715503;0.48417202;0.49118900;0.49820599;0.50522297;0.51223996;0.51925695;0.52627393;0.53329092;0.54030790;0.54732489;0.55434187;0.56135886;0.56837585;0.58942680;0.59644379;0.60346077;0.61047776;0.61749475;0.62451173;0.63152872;0.63854570;0.64556269;0.65257968;0.65959666;0.66661365;0.67363063;0.68064762;0.68766460;0.69468159;0.70169858;0.70871556;0.71573255;0.72274953;0.72976652;0.73678350;0.74380049;0.75081748;0.75783446;0.76485145;0.77186843;0.77888542;0.78590240;0.79291939;0.79993638;0.80695336;0.81397035;0.82098733;0.82800432;0.83502130;0.84203829;0.84905528;0.85607226;0.86308925;0.87010623;0.87712322;0.88414020;0.89115719;0.89817418;0.90519116;0.91220815;0.91922513;0.92624212;0.96892478;1.00000000" dur="64.3600s" repeatCount="indefinite"/><animate attributeName="stroke-dashoffset" values="0.0000;0.0000;-2.8000;-18.2000;-46.2000;-74.2000;-89.6000;-105.0000;-120.4000;-135.8000;-163.8000;-191.8000;-219.8000;-235.2000;-250.6000;-278.6000;-306.6000;-334.6000;-362.6000;-390.6000;-418.6000;-446.6000;-474.6000;-502.6000;-530.6000;-558.6000;-574.0000;-602.0000;-630.0000;-645.4000;-673.4000;-701.4000;-729.4000;-757.4000;-785.4000;-813.4000;-841.4000;-869.4000;-897.4000;-925.4000;-953.4000;-981.4000;-1009.4000;-1037.4000;-1065.4000;-1093.4000;-1121.4000;-1149.4000;-1177.4000;-1205.4000;-1233.4000;-1261.4000;-1289.4000;-1317.4000;-1345.4000;-1373.4000;-1401.4000;-1429.4000;-1457.4000;-1472.8000;-1488.2000;-1503.6000;-1519.0000;-1547.0000;-1562.4000;-1577.8000;-1593.2000;-1608.6000;-1636.6000;-1664.6000;-1692.6000;-1720.6000;-1748.6000;-1776.6000;-1804.6000;-1832.6000;-1860.6000;-1876.0000;-1904.0000;-1932.0000;-1960.0000;-1988.0000;-2072.0000;-2100.0000;-2128.0000;-2156.0000;-2184.0000;-2199.4000;-2227.4000;-2255.4000;-2270.8000;-2298.8000;-2326.8000;-2342.2000;-2357.6000;-2385.6000;-2413.6000;-2441.6000;-2457.0000;-2485.0000;-2500.4000;-2528.4000;-2543.8000;-2571.8000;-2599.8000;-2615.2000;-2643.2000;-2658.6000;-2686.6000;-2714.6000;-2742.6000;-2770.6000;-2798.6000;-2826.6000;-2854.6000;-2882.6000;-2910.6000;-2938.6000;-2966.6000;-2994.6000;-3022.6000;-3050.6000;-3078.6000;-3106.6000;-3134.6000;-3162.6000;-3178.0000;-3193.4000;-3208.8000;-3224.2000;-3239.6000;-3409.9174;-3409.9174" keyTimes="0.00000000;0.00701699;0.01403397;0.02105096;0.02806794;0.03508493;0.04210191;0.04911890;0.05613589;0.06315287;0.07016986;0.07718684;0.08420383;0.09122081;0.09823780;0.10525479;0.11227177;0.11928876;0.12630574;0.13332273;0.14033972;0.14735670;0.15437369;0.16139067;0.16840766;0.17542464;0.18244163;0.18945862;0.19647560;0.20349259;0.21050957;0.21752656;0.22454354;0.23156053;0.23857752;0.24559450;0.25261149;0.25962847;0.26664546;0.27366244;0.28067943;0.28769642;0.29471340;0.30173039;0.30874737;0.31576436;0.32278134;0.32979833;0.33681532;0.34383230;0.35084929;0.35786627;0.36488326;0.37190024;0.37891723;0.38593422;0.39295120;0.39996819;0.40698517;0.41400216;0.42101915;0.42803613;0.43505312;0.44207010;0.44908709;0.45610407;0.46312106;0.47013805;0.47715503;0.48417202;0.49118900;0.49820599;0.50522297;0.51223996;0.51925695;0.52627393;0.53329092;0.54030790;0.54732489;0.55434187;0.56135886;0.56837585;0.58942680;0.59644379;0.60346077;0.61047776;0.61749475;0.62451173;0.63152872;0.63854570;0.64556269;0.65257968;0.65959666;0.66661365;0.67363063;0.68064762;0.68766460;0.69468159;0.70169858;0.70871556;0.71573255;0.72274953;0.72976652;0.73678350;0.74380049;0.75081748;0.75783446;0.76485145;0.77186843;0.77888542;0.78590240;0.79291939;0.79993638;0.80695336;0.81397035;0.82098733;0.82800432;0.83502130;0.84203829;0.84905528;0.85607226;0.86308925;0.87010623;0.87712322;0.88414020;0.89115719;0.89817418;0.90519116;0.91220815;0.91922513;0.92624212;0.96892478;1.00000000" dur="64.3600s" repeatCount="indefinite"/></path>
+<g><circle r="6" fill="#dba3ff"/><circle cx="2" cy="-2" r="1.2" fill="#210d36"/><circle cx="2" cy="2" r="1.2" fill="#210d36"/><animateMotion path="M 116.5,151.5 L 144.5,151.5 L 144.5,179.5 L 144.5,207.5 L 144.5,235.5 L 172.5,235.5 L 172.5,207.5 L 172.5,179.5 L 172.5,151.5 L 172.5,123.5 L 172.5,95.5 L 172.5,67.5 L 200.5,67.5 L 200.5,95.5 L 200.5,123.5 L 200.5,151.5 L 200.5,179.5 L 200.5,207.5 L 200.5,235.5 L 228.5,235.5 L 228.5,207.5 L 228.5,179.5 L 228.5,151.5 L 228.5,123.5 L 228.5,95.5 L 228.5,67.5 L 256.5,67.5 L 256.5,95.5 L 256.5,123.5 L 256.5,151.5 L 256.5,179.5 L 256.5,207.5 L 256.5,235.5 L 284.5,235.5 L 284.5,207.5 L 284.5,179.5 L 284.5,151.5 L 284.5,123.5 L 284.5,95.5 L 284.5,67.5 L 312.5,67.5 L 312.5,95.5 L 312.5,123.5 L 312.5,151.5 L 312.5,179.5 L 312.5,207.5 L 312.5,235.5 L 340.5,235.5 L 340.5,207.5 L 340.5,179.5 L 340.5,151.5 L 340.5,123.5 L 340.5,95.5 L 340.5,67.5 L 368.5,67.5 L 368.5,95.5 L 368.5,123.5 L 368.5,151.5 L 368.5,179.5 L 368.5,207.5 L 368.5,235.5 L 396.5,235.5 L 396.5,207.5 L 396.5,179.5 L 396.5,151.5 L 396.5,123.5 L 396.5,95.5 L 396.5,67.5 L 424.5,67.5 L 424.5,95.5 L 424.5,123.5 L 424.5,151.5 L 424.5,179.5 L 424.5,207.5 L 424.5,235.5 L 452.5,235.5 L 452.5,207.5 L 452.5,179.5 L 452.5,151.5 L 452.5,123.5 L 452.5,95.5 L 452.5,67.5 L 536.5,67.5 L 536.5,95.5 L 536.5,123.5 L 536.5,151.5 L 536.5,179.5 L 536.5,207.5 L 536.5,235.5 L 564.5,235.5 L 564.5,207.5 L 564.5,179.5 L 564.5,151.5 L 564.5,123.5 L 564.5,95.5 L 564.5,67.5 L 592.5,67.5 L 592.5,95.5 L 592.5,123.5 L 592.5,151.5 L 592.5,179.5 L 592.5,207.5 L 592.5,235.5 L 620.5,235.5 L 620.5,207.5 L 620.5,179.5 L 620.5,151.5 L 620.5,123.5 L 620.5,95.5 L 620.5,67.5 L 648.5,67.5 L 648.5,95.5 L 648.5,123.5 L 648.5,151.5 L 648.5,179.5 L 648.5,207.5 L 648.5,235.5 L 676.5,235.5 L 676.5,207.5 L 676.5,179.5 L 676.5,151.5 L 676.5,123.5 L 676.5,95.5 L 676.5,67.5 L 704.5,67.5 L 704.5,95.5 L 704.5,123.5 L 704.5,151.5 L 704.5,179.5 L 704.5,207.5 L 704.5,235.5 L 732.5,67.5" keyPoints="0.00000000;0.00724203;0.01448407;0.02172610;0.02896813;0.03621017;0.04345220;0.05069423;0.05793627;0.06517830;0.07242034;0.07966237;0.08690440;0.09414644;0.10138847;0.10863050;0.11587254;0.12311457;0.13035660;0.13759864;0.14484067;0.15208270;0.15932474;0.16656677;0.17380881;0.18105084;0.18829287;0.19553491;0.20277694;0.21001897;0.21726101;0.22450304;0.23174507;0.23898711;0.24622914;0.25347117;0.26071321;0.26795524;0.27519728;0.28243931;0.28968134;0.29692338;0.30416541;0.31140744;0.31864948;0.32589151;0.33313354;0.34037558;0.34761761;0.35485964;0.36210168;0.36934371;0.37658575;0.38382778;0.39106981;0.39831185;0.40555388;0.41279591;0.42003795;0.42727998;0.43452201;0.44176405;0.44900608;0.45624811;0.46349015;0.47073218;0.47797421;0.48521625;0.49245828;0.49970032;0.50694235;0.51418438;0.52142642;0.52866845;0.53591048;0.54315252;0.55039455;0.55763658;0.56487862;0.57212065;0.57936268;0.58660472;0.60833082;0.61557285;0.62281489;0.63005692;0.63729895;0.64454099;0.65178302;0.65902505;0.66626709;0.67350912;0.68075115;0.68799319;0.69523522;0.70247726;0.70971929;0.71696132;0.72420336;0.73144539;0.73868742;0.74592946;0.75317149;0.76041352;0.76765556;0.77489759;0.78213962;0.78938166;0.79662369;0.80386572;0.81110776;0.81834979;0.82559183;0.83283386;0.84007589;0.84731793;0.85455996;0.86180199;0.86904403;0.87628606;0.88352809;0.89077013;0.89801216;0.90525419;0.91249623;0.91973826;0.92698030;0.93422233;0.94146436;0.94870640;0.95594843;1.00000000;1.00000000" keyTimes="0.00000000;0.00701699;0.01403397;0.02105096;0.02806794;0.03508493;0.04210191;0.04911890;0.05613589;0.06315287;0.07016986;0.07718684;0.08420383;0.09122081;0.09823780;0.10525479;0.11227177;0.11928876;0.12630574;0.13332273;0.14033972;0.14735670;0.15437369;0.16139067;0.16840766;0.17542464;0.18244163;0.18945862;0.19647560;0.20349259;0.21050957;0.21752656;0.22454354;0.23156053;0.23857752;0.24559450;0.25261149;0.25962847;0.26664546;0.27366244;0.28067943;0.28769642;0.29471340;0.30173039;0.30874737;0.31576436;0.32278134;0.32979833;0.33681532;0.34383230;0.35084929;0.35786627;0.36488326;0.37190024;0.37891723;0.38593422;0.39295120;0.39996819;0.40698517;0.41400216;0.42101915;0.42803613;0.43505312;0.44207010;0.44908709;0.45610407;0.46312106;0.47013805;0.47715503;0.48417202;0.49118900;0.49820599;0.50522297;0.51223996;0.51925695;0.52627393;0.53329092;0.54030790;0.54732489;0.55434187;0.56135886;0.56837585;0.58942680;0.59644379;0.60346077;0.61047776;0.61749475;0.62451173;0.63152872;0.63854570;0.64556269;0.65257968;0.65959666;0.66661365;0.67363063;0.68064762;0.68766460;0.69468159;0.70169858;0.70871556;0.71573255;0.72274953;0.72976652;0.73678350;0.74380049;0.75081748;0.75783446;0.76485145;0.77186843;0.77888542;0.78590240;0.79291939;0.79993638;0.80695336;0.81397035;0.82098733;0.82800432;0.83502130;0.84203829;0.84905528;0.85607226;0.86308925;0.87010623;0.87712322;0.88414020;0.89115719;0.89817418;0.90519116;0.91220815;0.91922513;0.92624212;0.96892478;1.00000000" calcMode="linear" rotate="auto" dur="64.3600s" repeatCount="indefinite"/></g></g>
 <style>@media(prefers-reduced-motion:reduce){.animated-snake,.food{display:none}}</style>
 <g class="static-food" style="display:none">
-<rect x="146" y="139" width="25" height="25" rx="2" fill="#a9dba9"/>
-<rect x="146" y="167" width="25" height="25" rx="2" fill="#77bc75"/>
-<rect x="146" y="195" width="25" height="25" rx="2" fill="#a9dba9"/>
-<rect x="174" y="111" width="25" height="25" rx="2" fill="#77bc75"/>
-<rect x="174" y="139" width="25" height="25" rx="2" fill="#77bc75"/>
-<rect x="174" y="167" width="25" height="25" rx="2" fill="#77bc75"/>
-<rect x="174" y="195" width="25" height="25" rx="2" fill="#a9dba9"/>
-<rect x="202" y="83" width="25" height="25" rx="2" fill="#77bc75"/>
-<rect x="202" y="111" width="25" height="25" rx="2" fill="#a9dba9"/>
-<rect x="258" y="55" width="25" height="25" rx="2" fill="#77bc75"/>
-<rect x="258" y="139" width="25" height="25" rx="2" fill="#38a357"/>
-<rect x="370" y="195" width="25" height="25" rx="2" fill="#38a357"/>
-<rect x="370" y="223" width="25" height="25" rx="2" fill="#a9dba9"/>
-<rect x="398" y="55" width="25" height="25" rx="2" fill="#a9dba9"/>
-<rect x="398" y="83" width="25" height="25" rx="2" fill="#38a357"/>
-<rect x="398" y="111" width="25" height="25" rx="2" fill="#167c3b"/>
-<rect x="398" y="139" width="25" height="25" rx="2" fill="#77bc75"/>
-<rect x="398" y="195" width="25" height="25" rx="2" fill="#a9dba9"/>
-<rect x="398" y="223" width="25" height="25" rx="2" fill="#77bc75"/>
-<rect x="454" y="167" width="25" height="25" rx="2" fill="#38a357"/>
-<rect x="538" y="195" width="25" height="25" rx="2" fill="#77bc75"/>
-<rect x="566" y="83" width="25" height="25" rx="2" fill="#a9dba9"/>
-<rect x="566" y="111" width="25" height="25" rx="2" fill="#a9dba9"/>
-<rect x="566" y="195" width="25" height="25" rx="2" fill="#a9dba9"/>
-<rect x="594" y="111" width="25" height="25" rx="2" fill="#a9dba9"/>
-<rect x="594" y="167" width="25" height="25" rx="2" fill="#a9dba9"/>
-<rect x="594" y="223" width="25" height="25" rx="2" fill="#a9dba9"/>
-<rect x="622" y="111" width="25" height="25" rx="2" fill="#a9dba9"/>
-<rect x="622" y="167" width="25" height="25" rx="2" fill="#a9dba9"/>
-<rect x="706" y="111" width="25" height="25" rx="2" fill="#a9dba9"/>
-<rect x="706" y="139" width="25" height="25" rx="2" fill="#77bc75"/>
-<rect x="706" y="167" width="25" height="25" rx="2" fill="#77bc75"/>
-<rect x="706" y="195" width="25" height="25" rx="2" fill="#a9dba9"/>
-<rect x="706" y="223" width="25" height="25" rx="2" fill="#38a357"/>
+<rect x="132" y="139" width="25" height="25" rx="2" fill="#a9dba9"/>
+<rect x="132" y="167" width="25" height="25" rx="2" fill="#77bc75"/>
+<rect x="132" y="195" width="25" height="25" rx="2" fill="#a9dba9"/>
+<rect x="160" y="111" width="25" height="25" rx="2" fill="#77bc75"/>
+<rect x="160" y="139" width="25" height="25" rx="2" fill="#77bc75"/>
+<rect x="160" y="167" width="25" height="25" rx="2" fill="#77bc75"/>
+<rect x="160" y="195" width="25" height="25" rx="2" fill="#a9dba9"/>
+<rect x="188" y="83" width="25" height="25" rx="2" fill="#77bc75"/>
+<rect x="188" y="111" width="25" height="25" rx="2" fill="#a9dba9"/>
+<rect x="244" y="55" width="25" height="25" rx="2" fill="#77bc75"/>
+<rect x="244" y="139" width="25" height="25" rx="2" fill="#38a357"/>
+<rect x="356" y="195" width="25" height="25" rx="2" fill="#38a357"/>
+<rect x="356" y="223" width="25" height="25" rx="2" fill="#a9dba9"/>
+<rect x="384" y="55" width="25" height="25" rx="2" fill="#a9dba9"/>
+<rect x="384" y="83" width="25" height="25" rx="2" fill="#38a357"/>
+<rect x="384" y="111" width="25" height="25" rx="2" fill="#167c3b"/>
+<rect x="384" y="139" width="25" height="25" rx="2" fill="#77bc75"/>
+<rect x="384" y="195" width="25" height="25" rx="2" fill="#a9dba9"/>
+<rect x="384" y="223" width="25" height="25" rx="2" fill="#77bc75"/>
+<rect x="440" y="167" width="25" height="25" rx="2" fill="#38a357"/>
+<rect x="524" y="195" width="25" height="25" rx="2" fill="#77bc75"/>
+<rect x="552" y="83" width="25" height="25" rx="2" fill="#a9dba9"/>
+<rect x="552" y="111" width="25" height="25" rx="2" fill="#a9dba9"/>
+<rect x="552" y="195" width="25" height="25" rx="2" fill="#a9dba9"/>
+<rect x="580" y="111" width="25" height="25" rx="2" fill="#a9dba9"/>
+<rect x="580" y="167" width="25" height="25" rx="2" fill="#a9dba9"/>
+<rect x="580" y="223" width="25" height="25" rx="2" fill="#a9dba9"/>
+<rect x="608" y="111" width="25" height="25" rx="2" fill="#a9dba9"/>
+<rect x="608" y="167" width="25" height="25" rx="2" fill="#a9dba9"/>
+<rect x="692" y="111" width="25" height="25" rx="2" fill="#a9dba9"/>
+<rect x="692" y="139" width="25" height="25" rx="2" fill="#77bc75"/>
+<rect x="692" y="167" width="25" height="25" rx="2" fill="#77bc75"/>
+<rect x="692" y="195" width="25" height="25" rx="2" fill="#a9dba9"/>
+<rect x="692" y="223" width="25" height="25" rx="2" fill="#38a357"/>
 </g><style>@media(prefers-reduced-motion:reduce){.static-food{display:inline!important}}</style>
-<text x="20" y="269" font-size="10" fill="#536b7e" font-weight="400" text-anchor="start">06 Aug 2025 – 26 Dec 2026 · // = omitted zero-activity weeks</text>
+<text x="20" y="269" font-size="10" fill="#536b7e" font-weight="400" text-anchor="start">06 Aug 2025 – 27 Dec 2026 · // = omitted zero-activity weeks</text>
 <text x="20" y="284" font-size="10" fill="#536b7e" font-weight="400" text-anchor="start">Snake eats one active-day tile and grows; the board resets at the end.</text>
 </svg>
