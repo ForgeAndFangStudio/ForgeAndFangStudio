@@ -7,7 +7,7 @@
 <text x="20" y="101" font-size="12" fill="#e8e0ee" font-weight="400" text-anchor="start">Longest streak</text>
 <text x="600" y="101" font-size="14" fill="#00f0ff" font-weight="700" text-anchor="end">6 days</text>
 <text x="20" y="124" font-size="12" fill="#e8e0ee" font-weight="400" text-anchor="start">Active days</text>
-<text x="600" y="124" font-size="14" fill="#00f0ff" font-weight="700" text-anchor="end">35</text>
+<text x="600" y="124" font-size="14" fill="#00f0ff" font-weight="700" text-anchor="end">36</text>
 <text x="20" y="147" font-size="12" fill="#e8e0ee" font-weight="400" text-anchor="start">Last 30 days</text>
-<text x="600" y="147" font-size="14" fill="#00f0ff" font-weight="700" text-anchor="end">76</text>
+<text x="600" y="147" font-size="14" fill="#00f0ff" font-weight="700" text-anchor="end">89</text>
 </svg>
