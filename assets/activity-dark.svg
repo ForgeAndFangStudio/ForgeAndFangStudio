@@ -1,29 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="390" viewBox="0 0 920 390" role="img" aria-labelledby="title desc" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
 <title id="title">Forge &amp; Fang Studios — GitHub contribution activity</title>
-<desc id="desc">425 contributions, 36 active days, 89 in the latest 30 days, since 2025-08-06, based on public GitHub calendar totals including private counts GitHub exposes.</desc>
+<desc id="desc">460 contributions, 37 active days, 123 in the latest 30 days, since 2025-08-06, based on public GitHub calendar totals including private counts GitHub exposes.</desc>
 <rect x="1" y="1" width="918" height="388" rx="18" fill="#0c111b" stroke="#26374a"/>
 <rect x="25" y="25" width="4" height="42" rx="2" fill="#64f7b1"/>
 <text x="43" y="36" font-size="12" fill="#57cffc" font-weight="700">FORGE &amp; FANG  /  FIELD NOTES</text>
 <text x="43" y="64" font-size="26" fill="#e8f0f6" font-weight="700">Engineering activity</text>
-<text x="675" y="39" font-size="11" fill="#a5b5c6" font-weight="600">CALENDAR THROUGH 30 DEC 2026</text>
+<text x="675" y="39" font-size="11" fill="#a5b5c6" font-weight="600">CALENDAR THROUGH 31 DEC 2026</text>
 <rect x="24" y="84" width="209" height="84" rx="11" fill="#131c2b" stroke="#26374a"/>
 <text x="38" y="105" font-size="12" fill="#a5b5c6" font-weight="600">Contributions</text>
-<text x="38" y="136" font-size="27" fill="#64f7b1" font-weight="700">425</text>
+<text x="38" y="136" font-size="27" fill="#64f7b1" font-weight="700">460</text>
 <text x="38" y="155" font-size="11" fill="#a5b5c6" font-weight="400">Since account creation</text>
 <rect x="245" y="84" width="209" height="84" rx="11" fill="#131c2b" stroke="#26374a"/>
 <text x="259" y="105" font-size="12" fill="#a5b5c6" font-weight="600">Active days</text>
-<text x="259" y="136" font-size="27" fill="#64f7b1" font-weight="700">36</text>
+<text x="259" y="136" font-size="27" fill="#64f7b1" font-weight="700">37</text>
 <text x="259" y="155" font-size="11" fill="#a5b5c6" font-weight="400">Days with activity</text>
 <rect x="466" y="84" width="209" height="84" rx="11" fill="#131c2b" stroke="#26374a"/>
 <text x="480" y="105" font-size="12" fill="#a5b5c6" font-weight="600">Last 30 days</text>
-<text x="480" y="136" font-size="27" fill="#64f7b1" font-weight="700">89</text>
+<text x="480" y="136" font-size="27" fill="#64f7b1" font-weight="700">123</text>
 <text x="480" y="155" font-size="11" fill="#a5b5c6" font-weight="400">Recent contributions</text>
 <rect x="687" y="84" width="209" height="84" rx="11" fill="#131c2b" stroke="#26374a"/>
 <text x="701" y="105" font-size="12" fill="#a5b5c6" font-weight="600">Current streak</text>
-<text x="701" y="136" font-size="27" fill="#64f7b1" font-weight="700">1 days</text>
+<text x="701" y="136" font-size="27" fill="#64f7b1" font-weight="700">2 days</text>
 <text x="701" y="155" font-size="11" fill="#a5b5c6" font-weight="400">Best: 6 days</text>
 <text x="27" y="194" font-size="12" fill="#e8f0f6" font-weight="700">ALL-TIME CONTRIBUTION MATRIX</text>
-<text x="27" y="340" font-size="12" fill="#a5b5c6" font-weight="400">Coverage: 06 Aug 2025 – 30 Dec 2026</text>
+<text x="27" y="340" font-size="12" fill="#a5b5c6" font-weight="400">Coverage: 06 Aug 2025 – 31 Dec 2026</text>
 <text x="27" y="361" font-size="12" fill="#a5b5c6" font-weight="400">All public + shared private activity · // = omitted zero-activity weeks.</text>
 <text x="97" y="214" font-size="11" fill="#57cffc" font-weight="700">2025</text>
 <text x="377" y="214" font-size="11" fill="#57cffc" font-weight="700">2026</text>
@@ -168,7 +168,8 @@
 <rect x="517" y="222" width="17" height="14" rx="2" fill="#154d40"><title>2026-12-27: 1 contributions</title></rect>
 <rect x="517" y="236" width="17" height="14" rx="2" fill="#202c3d"><title>2026-12-28: 0 contributions</title></rect>
 <rect x="517" y="250" width="17" height="14" rx="2" fill="#217a55"><title>2026-12-29: 13 contributions</title></rect>
-<rect x="517" y="264" width="17" height="14" rx="2" fill="#202c3d"><title>2026-12-30: 0 contributions</title></rect>
+<rect x="517" y="264" width="17" height="14" rx="2" fill="#64f7b1"><title>2026-12-30: 35 contributions</title></rect>
+<rect x="517" y="278" width="17" height="14" rx="2" fill="#202c3d"><title>2026-12-31: 0 contributions</title></rect>
 <text x="686" y="342" font-size="11" fill="#a5b5c6" font-weight="400">Less</text>
 <rect x="720" y="330" width="11" height="11" rx="2" fill="#202c3d"/>
 <rect x="735" y="330" width="11" height="11" rx="2" fill="#154d40"/>
